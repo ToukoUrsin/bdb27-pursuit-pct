@@ -3,11 +3,11 @@
 Entry to the NFL Big Data Bowl 2027 (Kaggle, Open Track) by Touko Ursin.
 
 - Writeup text: [submission/writeup.md](submission/writeup.md)
-- Notebook (runs on Kaggle; reads only the competition data): [notebook/pursuit.ipynb](notebook/pursuit.ipynb). Public copy: https://www.kaggle.com/code/toukoursin/pursuit-rookie-motor-vs-combine-sprint
+- Notebook (runs on Kaggle; reads only the competition data): [notebook/pursuit.ipynb](notebook/pursuit.ipynb). Kaggle copy (made public at submission): https://www.kaggle.com/code/toukoursin/pursuit-rookie-motor-vs-combine-sprint
 - Figures and numbers.json from the notebook's final run: [figures/](figures/)
 
 ## Reproduce
-Open the Kaggle notebook and press "Run All" (CPU, about 4 minutes). With the Kaggle CLI: `kaggle kernels push -p notebook`. It writes `numbers.json`, the source of every number in the writeup, plus the figures and `pursuit_pct_all_players.csv`.
+Open the Kaggle notebook and press "Run All" (CPU, about 3 minutes). With the Kaggle CLI: `kaggle kernels push -p notebook`. It writes `numbers.json`, the source of every number in the writeup, plus the figures and `pursuit_pct_all_players.csv`.
 
 The competition data is licensed CC BY-NC 4.0 and is not copied into this repository.
 
