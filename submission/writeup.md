@@ -2,7 +2,7 @@
 
 **Summary.** Each player's tracked Combine 40 gives him a sprint profile: a top speed and an acceleration time. We use it to score 57,735 regular-season chases by 155 young DBs and DLs. Three findings:
 
-1. **Combine top speed is a ceiling, and it carries into games.** No chase peak exceeds it. A season's 99th-percentile play reaches a median 83% (DB) and 74% (DL) of it, and a faster 40 means a faster game top speed in both groups.
+1. **Combine top speed is a ceiling, and it carries into games.** No chase peak exceeds it. A season's 99th-percentile play reaches a median 84% (DB) and 74% (DL) of it, and a faster 40 means a faster game top speed in both groups.
 2. **Pursuit%** is a player's peak closing speed on a chase as a share of the speed his Combine profile could reach, after adjusting for the situation. Role means are equal, and its split-half reliability is 0.77.
 3. **Honest limits.** Raw closing speed and a stopwatch 40 do as well. It forecasts neither tackles nor snaps, is a season number, and was not checked on film.
 
@@ -14,7 +14,7 @@ Coaches grade pursuit: when the ball went away, did he run to it? Sports scienti
 
 We fit the mono-exponential sprint model, `v(t) = vmax·(1 − e^(−(t − t0)/tau))`, to 793 tracked 40s by 418 players (Figure 1), with `vmax` fixed rather than jointly fitted:
 
-- **`vmax`** is the attempt's peak smoothed speed, reached near 40 yards. It repeats at r = 0.92 (DB) and 0.98 (DL); we keep each player's best.
+- **`vmax`** is the attempt's peak smoothed speed. It repeats at r = 0.92 (DB) and 0.98 (DL); we keep each player's best.
 - **`tau`** and `t0` are least-squares fits, averaged over attempts. `tau` repeats at r = 0.56 (DB) and 0.63 (DL) but barely tracks the official 10-yard split (r = 0.12, 0.02). It is shrunk toward the group median (1.14 s) in proportion to its repeatability.
 
 Together they give a **reachable speed**: starting at `v0` toward the play, with `T` seconds, `reach = vmax − (vmax − v0)·e^(−T/tau)`. A player moving away from the play starts at `v0 = 0` with no braking cost, so his reach is generous.
@@ -61,10 +61,10 @@ We built six versions, all through the same situation model. Reliability compare
 *Table 1. Six versions on four tests. CIs from player-cluster bootstraps; forward-test p-values from OLS.*
 
 - **The Combine denominator adds nothing measurable.** Raw closing speed (E) ties Pursuit% on every test (A − E reliability: −0.033 to 0.009). A group-median profile (B) is slightly *more* reliable than each player's own (A − B: −0.021 to −0.001), and a stopwatch 40 (C) matches the tracked one. The only version it beats is an in-game ceiling (D), by 0.12 to 0.27. What the Combine adds is interpretation: m reads as a share of what this player could reach.
-- **Peak speed in any direction (P) is more repeatable but is not pursuit:** it correlates 0.44 with peak closing speed and credits momentum from a rush or drop.
-- **It is not a production forecast.** No version adds significantly to forward tackles or next-season snaps. Within a season, far-chase tackle rate correlates with Pursuit% at r = 0.10 (DB) and 0.26 (DL).
+- **Peak speed in any direction (P) is at least as repeatable (A − P: −0.14 to 0.02) but is not pursuit:** it correlates 0.44 with peak closing speed and credits momentum from a rush or drop.
+- **It is not a production forecast.** No version adds significantly to forward tackles or next-season snaps. Over the same games, a player's tackle rate on far chases correlates with Pursuit% at r = 0.10 (DB) and 0.26 (DL).
 
-**What the Combine tells scouts.** No chase peak exceeded the player's Combine top speed (highest 96%), though 2 of 205 player-seasons had one play faster than it. A player's fastest chases reach a median 72% (DB) and 65% (DL) of it, and his 99th-percentile play 83% and 74%. A faster 40 shows up on Sundays in both groups: +0.43 yd/s per yd/s for DBs [0.21, 0.66] and +0.51 for DLs [0.24, 0.78], adjusted for weight, with CIs clustered by player. (DL `vmax` and weight correlate at −0.80; the raw DL slope is 0.72.)
+**What the Combine tells scouts.** No chase peak exceeded the player's Combine top speed (highest 96%), though 2 of 205 player-seasons had one play faster than it. A player's fastest chases reach a median 72% (DB) and 65% (DL) of it, and his 99th-percentile play 84% and 74%. A faster 40 shows up on Sundays in both groups: +0.43 yd/s per yd/s for DBs [0.21, 0.66] and +0.51 for DLs [0.24, 0.78], adjusted for weight, with CIs clustered by player. (DL `vmax` and weight correlate at −0.80; the raw DL slope is 0.72.)
 
 ## 4. What it shows
 
@@ -93,7 +93,7 @@ On the left, the run ended 14.7 yards away. He closed at 5.9 of a reachable 10.1
 ## 6. Season, not week
 
 ![Figure 4](figures/fig4_weekly.png)
-*Figure 4. Pursuit% over each player's last four games within a season, with 90% bands, for the DB and DL with the most games in the data.*
+*Figure 4. Pursuit% over each player's last four games within a season, with 90% bands, for a DB and a DL with among the most games in the data.*
 
 A player has a median of 18 chases per game. One game gives a standard error of 4.26 points, against a player SD of 2.78. Four games give 2.13 and eight give 1.50. A change between two 4-game windows must exceed **5.90 points** to be real, which is more than two player SDs, and most swings in Figure 4 stay inside it. Pursuit% is a season trait for scouting and roster review.
 
