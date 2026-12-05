@@ -3,7 +3,7 @@
 Entry to the NFL Big Data Bowl 2027 (Kaggle, Open Track) by Touko Ursin.
 
 - Writeup text: [submission/writeup.md](submission/writeup.md)
-- Notebook (runs on Kaggle; reads only the competition data): [notebook/pursuit.ipynb](notebook/pursuit.ipynb). Kaggle copy (made public at submission): https://www.kaggle.com/code/toukoursin/pursuit-rookie-motor-vs-combine-sprint
+- Notebook (runs on Kaggle; reads only the competition data): [notebook/pursuit.ipynb](notebook/pursuit.ipynb). Public Kaggle notebook: https://www.kaggle.com/code/toukoursin/pursuit-rookie-motor-vs-combine-sprint
 - Figures and numbers.json from the notebook's final run: [figures/](figures/)
 
 ## Reproduce

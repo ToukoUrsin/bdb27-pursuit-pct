@@ -43,52 +43,62 @@
   "TE": -0.91,
   "WR": -0.81
  },
- "n_chases": 59324,
+ "n_chases_dropped_penalty_fumble_lateral": 1589,
+ "n_chases": 57735,
  "n_players": 155,
  "players_by_group": {
   "DB": 78,
   "DL": 77
  },
  "n_peak_above_vmax": 0,
- "corr_peak_closing": 0.415,
+ "corr_peak_closing": 0.441,
+ "n_closing_above_peak": 0,
  "max_peak_over_vmax": 0.964,
  "seasons_in_league": {
-  "1": 27413,
-  "2": 22332,
-  "3": 9579
+  "1": 26694,
+  "2": 21725,
+  "3": 9316
+ },
+ "ptype_counts": {
+  "run": 33668,
+  "catch": 21452,
+  "scramble": 2588,
+  "other_pass": 27
  },
  "job_counts": {
   "DB": {
-   "deep_zone": 7464,
-   "man": 2905,
-   "run_or_na": 19025,
-   "rush": 574,
-   "under_zone": 4134
+   "deep_zone": 7205,
+   "man": 2764,
+   "pass_other": 54,
+   "run": 18812,
+   "rush": 361,
+   "under_zone": 3972
   },
   "DL": {
    "deep_zone": 0,
    "man": 8,
-   "run_or_na": 9338,
-   "rush": 15414,
-   "under_zone": 462
+   "pass_other": 15,
+   "run": 14856,
+   "rush": 9244,
+   "under_zone": 444
   }
  },
- "situation_model_r2": 0.421,
+ "situation_model_r2": 0.409,
  "variance_components_pts2": {
-  "player": 7.29,
-  "game_within_player": 4.3,
-  "chase": 268.01
+  "player": 7.74,
+  "game_within_player": 3.78,
+  "chase": 258.05
  },
- "mean_m": 0.322,
- "player_sd_pts": 2.7,
- "median_se_pts_150plus": 0.83,
+ "mean_m": 0.327,
+ "player_sd_pts": 2.78,
+ "median_se_pts_150plus": 0.81,
  "split_half": {
   "A": {
-   "r": 0.759,
-   "sb": 0.863,
+   "r": 0.774,
+   "sb": 0.873,
    "ci": [
-    0.651,
-    0.839
+    0.676,
+    0.846
    ],
    "diff_A_minus": [
     0.0,
@@ -96,63 +106,63 @@
    ]
   },
   "P": {
-   "r": 0.809,
-   "sb": 0.894,
+   "r": 0.823,
+   "sb": 0.903,
    "ci": [
-    0.743,
-    0.867
+    0.761,
+    0.877
    ],
    "diff_A_minus": [
-    -0.153,
-    0.031
+    -0.139,
+    0.024
    ]
   },
   "B": {
-   "r": 0.773,
-   "sb": 0.872,
+   "r": 0.784,
+   "sb": 0.879,
    "ci": [
-    0.669,
-    0.847
+    0.694,
+    0.855
    ],
    "diff_A_minus": [
-    -0.027,
-    -0.003
+    -0.021,
+    -0.001
    ]
   },
   "C": {
-   "r": 0.765,
-   "sb": 0.867,
+   "r": 0.777,
+   "sb": 0.874,
    "ci": [
-    0.655,
-    0.841
+    0.681,
+    0.847
    ],
    "diff_A_minus": [
-    -0.017,
-    0.005
+    -0.013,
+    0.006
    ]
   },
   "D": {
-   "r": 0.56,
-   "sb": 0.718,
+   "r": 0.583,
+   "sb": 0.736,
    "ci": [
-    0.41,
+    0.45,
     0.697
    ],
    "diff_A_minus": [
-    0.116,
-    0.279
+    0.122,
+    0.269
    ]
   },
   "E": {
-   "r": 0.77,
-   "sb": 0.87,
+   "r": 0.786,
+   "sb": 0.88,
    "ci": [
-    0.665,
-    0.845
+    0.696,
+    0.853
    ],
    "diff_A_minus": [
-    -0.036,
-    0.012
+    -0.033,
+    0.009
    ]
   }
  },
@@ -160,186 +170,186 @@
  "cold_start": [
   {
    "N": 5,
-   "player_seasons": 203,
-   "A": 0.144,
+   "player_seasons": 200,
+   "A": 0.194,
    "A_ci": [
-    0.007,
-    0.27
+    0.054,
+    0.325
    ],
-   "P": 0.193,
+   "P": 0.184,
    "P_ci": [
-    0.056,
-    0.321
+    0.042,
+    0.325
    ],
-   "B": 0.15,
+   "B": 0.199,
    "B_ci": [
-    0.009,
-    0.281
+    0.06,
+    0.33
    ],
-   "C": 0.147,
+   "C": 0.196,
    "C_ci": [
-    0.008,
-    0.275
+    0.057,
+    0.329
    ],
-   "D": 0.006,
+   "D": 0.081,
    "D_ci": [
-    -0.147,
-    0.153
+    -0.067,
+    0.234
    ],
-   "E": 0.142,
+   "E": 0.193,
    "E_ci": [
-    0.002,
-    0.271
+    0.052,
+    0.325
    ],
    "A_minus_C_ci": [
-    -0.011,
+    -0.009,
     0.005
    ],
    "A_minus_D_ci": [
-    0.026,
-    0.253
+    -0.008,
+    0.227
    ],
    "A_minus_E_ci": [
-    -0.017,
-    0.025
+    -0.019,
+    0.022
    ]
   },
   {
    "N": 10,
-   "player_seasons": 198,
-   "A": 0.214,
+   "player_seasons": 196,
+   "A": 0.227,
    "A_ci": [
-    0.086,
-    0.337
+    0.095,
+    0.352
    ],
-   "P": 0.252,
+   "P": 0.263,
    "P_ci": [
-    0.113,
-    0.377
+    0.126,
+    0.395
    ],
-   "B": 0.22,
+   "B": 0.232,
    "B_ci": [
-    0.085,
-    0.342
+    0.1,
+    0.359
    ],
-   "C": 0.214,
+   "C": 0.228,
    "C_ci": [
-    0.082,
-    0.336
+    0.096,
+    0.353
    ],
-   "D": 0.102,
+   "D": 0.149,
    "D_ci": [
-    -0.046,
-    0.257
+    0.003,
+    0.303
    ],
-   "E": 0.204,
+   "E": 0.225,
    "E_ci": [
-    0.073,
-    0.328
+    0.091,
+    0.352
    ],
    "A_minus_C_ci": [
     -0.01,
-    0.009
+    0.008
    ],
    "A_minus_D_ci": [
-    -0.004,
-    0.215
+    -0.038,
+    0.189
    ],
    "A_minus_E_ci": [
-    -0.01,
-    0.03
+    -0.017,
+    0.02
    ]
   },
   {
    "N": 20,
-   "player_seasons": 190,
-   "A": 0.191,
+   "player_seasons": 189,
+   "A": 0.221,
    "A_ci": [
-    0.063,
-    0.313
+    0.094,
+    0.347
    ],
-   "P": 0.315,
+   "P": 0.32,
    "P_ci": [
-    0.183,
-    0.434
+    0.194,
+    0.447
    ],
-   "B": 0.195,
+   "B": 0.226,
    "B_ci": [
-    0.061,
-    0.321
+    0.1,
+    0.354
    ],
-   "C": 0.193,
+   "C": 0.221,
    "C_ci": [
-    0.067,
-    0.315
+    0.096,
+    0.348
    ],
-   "D": 0.113,
+   "D": 0.145,
    "D_ci": [
-    -0.051,
-    0.261
+    -0.009,
+    0.288
    ],
-   "E": 0.183,
+   "E": 0.22,
    "E_ci": [
-    0.055,
-    0.309
+    0.098,
+    0.344
    ],
    "A_minus_C_ci": [
-    -0.015,
+    -0.012,
     0.011
    ],
    "A_minus_D_ci": [
-    -0.028,
-    0.179
+    -0.024,
+    0.171
    ],
    "A_minus_E_ci": [
-    -0.015,
-    0.031
+    -0.021,
+    0.021
    ]
   },
   {
    "N": 40,
-   "player_seasons": 175,
-   "A": 0.309,
+   "player_seasons": 173,
+   "A": 0.366,
    "A_ci": [
-    0.163,
-    0.454
+    0.228,
+    0.496
    ],
-   "P": 0.33,
+   "P": 0.358,
    "P_ci": [
-    0.184,
-    0.472
+    0.226,
+    0.491
    ],
-   "B": 0.315,
+   "B": 0.374,
    "B_ci": [
-    0.165,
-    0.46
+    0.237,
+    0.502
    ],
-   "C": 0.31,
+   "C": 0.366,
    "C_ci": [
-    0.164,
-    0.448
+    0.226,
+    0.493
    ],
-   "D": 0.249,
+   "D": 0.294,
    "D_ci": [
-    0.076,
-    0.419
+    0.14,
+    0.435
    ],
-   "E": 0.304,
+   "E": 0.36,
    "E_ci": [
-    0.152,
-    0.451
+    0.221,
+    0.488
    ],
    "A_minus_C_ci": [
-    -0.016,
-    0.012
+    -0.015,
+    0.013
    ],
    "A_minus_D_ci": [
-    -0.059,
-    0.184
+    -0.026,
+    0.191
    ],
    "A_minus_E_ci": [
     -0.019,
-    0.034
+    0.032
    ]
   }
  ],
@@ -347,103 +357,103 @@
   "n": 123,
   "r2_base": 0.2891,
   "A": {
-   "dR2": 0.0033,
+   "dR2": 0.0077,
    "ci": [
     0.0,
-    0.0425
+    0.0523
    ],
-   "coef": 0.048,
-   "p": 0.462
+   "coef": 0.072,
+   "p": 0.261
   },
   "P": {
-   "dR2": 0.009,
+   "dR2": 0.0101,
    "ci": [
     0.0,
-    0.0571
+    0.0609
    ],
-   "coef": 0.086,
-   "p": 0.225
+   "coef": 0.092,
+   "p": 0.198
   },
   "C": {
-   "dR2": 0.004,
+   "dR2": 0.009,
    "ci": [
-    0.0,
-    0.0458
+    0.0001,
+    0.0564
    ],
-   "coef": 0.053,
-   "p": 0.417
+   "coef": 0.078,
+   "p": 0.226
   },
   "D": {
-   "dR2": 0.008,
+   "dR2": 0.011,
    "ci": [
-    0.0,
-    0.0477
+    0.0001,
+    0.0613
    ],
-   "coef": 0.067,
-   "p": 0.252
+   "coef": 0.076,
+   "p": 0.18
   },
   "E": {
-   "dR2": 0.0031,
+   "dR2": 0.0073,
    "ci": [
     0.0,
-    0.0456
+    0.0523
    ],
-   "coef": 0.005,
-   "p": 0.477
+   "coef": 0.007,
+   "p": 0.276
   }
  },
  "forward_next_season_snaps": {
-  "n": 107,
-  "r2_base": 0.3771,
+  "n": 106,
+  "r2_base": 0.3586,
   "A": {
-   "dR2": 0.0059,
+   "dR2": 0.0014,
    "ci": [
     0.0,
-    0.0505
+    0.034
    ],
-   "coef": 3.857,
-   "p": 0.33
+   "coef": 1.794,
+   "p": 0.647
   },
   "P": {
-   "dR2": 0.0158,
+   "dR2": 0.0111,
    "ci": [
     0.0001,
-    0.0648
+    0.0565
    ],
-   "coef": 6.916,
-   "p": 0.11
+   "coef": 5.712,
+   "p": 0.189
   },
   "C": {
-   "dR2": 0.0053,
+   "dR2": 0.0011,
    "ci": [
     0.0,
-    0.0487
+    0.0319
    ],
-   "coef": 3.651,
-   "p": 0.355
+   "coef": 1.633,
+   "p": 0.677
   },
   "D": {
-   "dR2": 0.0001,
+   "dR2": 0.0002,
    "ci": [
     0.0,
-    0.0287
+    0.0322
    ],
-   "coef": 0.453,
-   "p": 0.9
+   "coef": -0.6,
+   "p": 0.869
   },
   "E": {
-   "dR2": 0.0061,
+   "dR2": 0.0017,
    "ci": [
     0.0,
-    0.0504
+    0.0344
    ],
-   "coef": 0.414,
-   "p": 0.321
+   "coef": 0.212,
+   "p": 0.609
   }
  },
  "concurrent_far_tackle_r": {
-  "DB": 0.089,
-  "DL": 0.271
+  "DB": 0.098,
+  "DL": 0.26
  },
  "transfer": {
   "DB": {
@@ -463,16 +473,16 @@
    ]
   },
   "DL": {
-   "slope_raw": 0.73,
-   "r": 0.747,
+   "slope_raw": 0.72,
+   "r": 0.742,
    "slope_wadj": 0.51,
    "ci_wadj": [
-    0.242,
-    0.778
+    0.241,
+    0.779
    ],
-   "r_vmax_weight": -0.8,
-   "n": 102,
-   "players": 61,
+   "r_vmax_weight": -0.796,
+   "n": 101,
+   "players": 60,
    "vmax_range": [
     8.85,
     11.44
@@ -482,15 +492,15 @@
  "chase_ceiling_share_of_vmax": {
   "DB": {
    "count": 104.0,
-   "25%": 0.688,
-   "50%": 0.718,
+   "25%": 0.684,
+   "50%": 0.719,
    "75%": 0.739
   },
   "DL": {
-   "count": 102.0,
-   "25%": 0.617,
+   "count": 101.0,
+   "25%": 0.608,
    "50%": 0.651,
-   "75%": 0.684
+   "75%": 0.681
   }
  },
  "season_top_share_of_vmax": {
@@ -502,7 +512,7 @@
    "max": 0.915
   },
   "DL": {
-   "count": 102.0,
+   "count": 101.0,
    "25%": 0.709,
    "50%": 0.738,
    "75%": 0.762,
@@ -510,106 +520,106 @@
   }
  },
  "n_season_max_above_vmax": 2,
- "n_player_seasons_transfer": 206,
+ "n_player_seasons_transfer": 205,
  "corr_pursuit_vmax_within": {
-  "DB": 0.239,
-  "DL": -0.028
+  "DB": 0.242,
+  "DL": -0.065
  },
  "corr_pursuit_weight_within": {
-  "DB": -0.033,
-  "DL": -0.183
+  "DB": -0.031,
+  "DL": -0.149
  },
  "spearman_pursuit_pick": {
-  "DB": -0.012,
-  "DL": 0.285
+  "DB": -0.018,
+  "DL": 0.288
  },
  "spearman_pursuit_chases_per_game": {
-  "DB": -0.028,
-  "DL": -0.571
+  "DB": -0.021,
+  "DL": -0.565
  },
  "mean_pursuit_by_role": {
   "CB": {
-   "mean": 32.52,
+   "mean": 33.02,
    "size": 31
   },
   "DB": {
-   "mean": 31.83,
+   "mean": 32.52,
    "size": 2
   },
   "EDGE": {
-   "mean": 33.13,
+   "mean": 33.56,
    "size": 30
   },
   "IDL": {
-   "mean": 33.04,
+   "mean": 33.67,
    "size": 24
   },
   "S": {
-   "mean": 32.59,
+   "mean": 33.09,
    "size": 23
   }
  },
  "mean_pursuit_round1_vs_rest": {
   "false": {
-   "mean": 33.01,
+   "mean": 33.53,
    "size": 98
   },
   "true": {
-   "mean": 31.08,
+   "mean": 31.59,
    "size": 12
   }
  },
  "within_player_by_game_snaps_pts": {
   "DB": {
-   "(0, 25]": 0.89,
-   "(25, 45]": 0.2,
+   "(0, 25]": 1.02,
+   "(25, 45]": 0.12,
    "(45, 999]": -0.19
   },
   "DL": {
-   "(0, 25]": 0.16,
-   "(25, 45]": -0.01,
-   "(45, 999]": -0.21
+   "(0, 25]": 0.18,
+   "(25, 45]": -0.02,
+   "(45, 999]": -0.22
   }
  },
  "within_player_by_game_snaps_n": {
   "DB": {
-   "(0, 25]": 3331,
-   "(25, 45]": 7688,
-   "(45, 999]": 23083
+   "(0, 25]": 3240,
+   "(25, 45]": 7503,
+   "(45, 999]": 22425
   },
   "DL": {
-   "(0, 25]": 8007,
-   "(25, 45]": 12052,
-   "(45, 999]": 5163
+   "(0, 25]": 7789,
+   "(25, 45]": 11741,
+   "(45, 999]": 5037
   }
  },
- "chases_per_game_median": 19.0,
+ "chases_per_game_median": 18.0,
  "se_pts_by_window_games": {
-  "1": 4.29,
-  "2": 3.03,
-  "4": 2.14,
-  "8": 1.52
+  "1": 4.26,
+  "2": 3.01,
+  "4": 2.13,
+  "8": 1.5
  },
- "min_detectable_change_4g_vs_4g_pts": 5.95,
+ "min_detectable_change_4g_vs_4g_pts": 5.9,
  "weekly_players": [
   "Jordan Battle",
   "Keeanu Benton"
  ],
  "flag_rule": {
-  "n_far_frontside_chases": 5995,
-  "n_flagged": 600,
-  "resid_threshold": -0.185
+  "n_far_frontside_chases": 4003,
+  "n_flagged": 401,
+  "resid_threshold": -0.18
  },
  "flag_rate_split_half": {
-  "n": 66,
-  "r": 0.323
+  "n": 42,
+  "r": 0.18
  },
- "n_leaderboard_players": 100,
+ "n_leaderboard_players": 98,
  "n_by_role": {
   "CB": 30,
-  "EDGE": 26,
+  "EDGE": 25,
   "S": 23,
-  "IDL": 20,
+  "IDL": 19,
   "DB": 1
  },
  "leaderboard": [
@@ -619,9 +629,9 @@
    "player": "Darrell Luter",
    "pos": "CB",
    "draft": "2023 #155",
-   "chases": 194,
+   "chases": 186,
    "games": 12,
-   "pursuit": "38.6 \u00b1 1.9"
+   "pursuit": "39.8 \u00b1 1.9"
   },
   {
    "role": "CB",
@@ -629,9 +639,9 @@
    "player": "Kelee Ringo",
    "pos": "CB",
    "draft": "2023 #105",
-   "chases": 387,
+   "chases": 380,
    "games": 26,
-   "pursuit": "36.2 \u00b1 1.4"
+   "pursuit": "36.9 \u00b1 1.4"
   },
   {
    "role": "CB",
@@ -639,9 +649,9 @@
    "player": "Josh Newton",
    "pos": "CB",
    "draft": "2024 #149",
-   "chases": 458,
+   "chases": 444,
    "games": 27,
-   "pursuit": "26.4 \u00b1 1.3"
+   "pursuit": "26.7 \u00b1 1.3"
   },
   {
    "role": "CB",
@@ -649,9 +659,9 @@
    "player": "Quinyon Mitchell",
    "pos": "CB",
    "draft": "2024 #22",
-   "chases": 1134,
+   "chases": 1091,
    "games": 32,
-   "pursuit": "26.3 \u00b1 1.0"
+   "pursuit": "26.5 \u00b1 1.0"
   },
   {
    "role": "S",
@@ -659,9 +669,9 @@
    "player": "Malaki Starks",
    "pos": "FS",
    "draft": "2025 #27",
-   "chases": 611,
+   "chases": 602,
    "games": 17,
-   "pursuit": "36.7 \u00b1 1.3"
+   "pursuit": "37.3 \u00b1 1.3"
   },
   {
    "role": "S",
@@ -669,9 +679,9 @@
    "player": "Cole Bishop",
    "pos": "SS",
    "draft": "2024 #60",
-   "chases": 782,
-   "games": 28,
-   "pursuit": "36.2 \u00b1 1.1"
+   "chases": 757,
+   "games": 27,
+   "pursuit": "36.7 \u00b1 1.1"
   },
   {
    "role": "S",
@@ -679,9 +689,9 @@
    "player": "Kaevon Merriweather",
    "pos": "SS",
    "draft": "2023 UDFA",
-   "chases": 255,
+   "chases": 250,
    "games": 23,
-   "pursuit": "30.0 \u00b1 1.7"
+   "pursuit": "30.5 \u00b1 1.7"
   },
   {
    "role": "S",
@@ -689,9 +699,9 @@
    "player": "Jordan Battle",
    "pos": "SS",
    "draft": "2023 #95",
-   "chases": 1329,
+   "chases": 1298,
    "games": 47,
-   "pursuit": "30.0 \u00b1 0.9"
+   "pursuit": "30.3 \u00b1 0.9"
   },
   {
    "role": "EDGE",
@@ -699,7 +709,7 @@
    "player": "Marshawn Kneeland",
    "pos": "DE",
    "draft": "2024 #56",
-   "chases": 245,
+   "chases": 238,
    "games": 18,
    "pursuit": "37.7 \u00b1 1.7"
   },
@@ -709,9 +719,9 @@
    "player": "Robert Beal",
    "pos": "DE",
    "draft": "2023 #173",
-   "chases": 197,
+   "chases": 193,
    "games": 24,
-   "pursuit": "37.2 \u00b1 1.8"
+   "pursuit": "37.6 \u00b1 1.8"
   },
   {
    "role": "EDGE",
@@ -719,9 +729,9 @@
    "player": "Jalen Redmond",
    "pos": "DE",
    "draft": "2023 UDFA",
-   "chases": 666,
+   "chases": 652,
    "games": 30,
-   "pursuit": "28.4 \u00b1 1.2"
+   "pursuit": "28.2 \u00b1 1.1"
   },
   {
    "role": "EDGE",
@@ -729,9 +739,9 @@
    "player": "Jared Verse",
    "pos": "OLB",
    "draft": "2024 #19",
-   "chases": 1004,
+   "chases": 982,
    "games": 34,
-   "pursuit": "25.1 \u00b1 1.0"
+   "pursuit": "26.2 \u00b1 1.0"
   },
   {
    "role": "IDL",
@@ -739,19 +749,19 @@
    "player": "Leonard Taylor",
    "pos": "DT",
    "draft": "2024 UDFA",
-   "chases": 237,
+   "chases": 228,
    "games": 19,
-   "pursuit": "35.9 \u00b1 1.8"
+   "pursuit": "37.1 \u00b1 1.7"
   },
   {
    "role": "IDL",
    "end": "top",
-   "player": "McKinnley Jackson",
-   "pos": "DT",
-   "draft": "2024 #97",
-   "chases": 266,
-   "games": 22,
-   "pursuit": "35.1 \u00b1 1.7"
+   "player": "Keondre Coburn",
+   "pos": "NT",
+   "draft": "2023 #194",
+   "chases": 168,
+   "games": 19,
+   "pursuit": "35.6 \u00b1 2.0"
   },
   {
    "role": "IDL",
@@ -759,19 +769,19 @@
    "player": "Keeanu Benton",
    "pos": "DT",
    "draft": "2023 #49",
-   "chases": 1159,
+   "chases": 1124,
    "games": 51,
-   "pursuit": "29.8 \u00b1 0.9"
+   "pursuit": "29.9 \u00b1 0.9"
   },
   {
    "role": "IDL",
    "end": "bottom",
-   "player": "T'Vondre Sweat",
-   "pos": "NT",
-   "draft": "2024 #38",
-   "chases": 720,
-   "games": 29,
-   "pursuit": "28.7 \u00b1 1.1"
+   "player": "Byron Murphy",
+   "pos": "DT",
+   "draft": "2024 #16",
+   "chases": 746,
+   "games": 31,
+   "pursuit": "29.8 \u00b1 1.1"
   }
  ],
  "ghost_examples": [
@@ -780,9 +790,9 @@
    "player": "Isaiah McGuire",
    "game_id": 2025101206,
    "play_id": 2605,
-   "m": 0.629,
+   "m": 0.583,
    "peak": 5.89,
-   "closing": 6.35,
+   "closing": 5.89,
    "reach": 10.1,
    "v0_toward": 0.0,
    "T": 4.5,
@@ -790,7 +800,7 @@
    "ghost_arrives_s": 2.4,
    "player_final_dist": 2.7,
    "yards": 10,
-   "job": "rush",
+   "job": "run",
    "desc": "(11:47) S.Anderson reported in as eligible.  J.Smith right end to PIT 42 for 10 yards (T.Campbell)."
   },
   {
@@ -798,9 +808,9 @@
    "player": "Isaiah McGuire",
    "game_id": 2024111704,
    "play_id": 1189,
-   "m": 0.018,
+   "m": 0.021,
    "peak": 4.97,
-   "closing": 0.17,
+   "closing": 0.2,
    "reach": 9.6,
    "v0_toward": 0.0,
    "T": 3.0,
@@ -808,7 +818,7 @@
    "ghost_arrives_s": 1.9,
    "player_final_dist": 11.8,
    "yards": 7,
-   "job": "rush",
+   "job": "run",
    "desc": "(14:14) A.Kamara right tackle to NO 27 for 7 yards (D.Bush)."
   }
  ]
