@@ -1,0 +1,195 @@
+{
+ "n_forty_attempts": 793,
+ "n_players_tracked_40": 418,
+ "repeat_vmax": {
+  "DB": 0.92,
+  "DL": 0.98,
+  "OL": 0.92,
+  "TE": 0.93,
+  "WR": 0.89
+ },
+ "repeat_tau": {
+  "DB": 0.4,
+  "DL": 0.66,
+  "OL": 0.59,
+  "TE": 0.35,
+  "WR": 0.13
+ },
+ "tau_by_group": {
+  "DB": 1.316,
+  "DL": 1.308,
+  "OL": 1.318,
+  "TE": 1.352,
+  "WR": 1.332
+ },
+ "vmax_src": {
+  "tracked": 418,
+  "none": 86,
+  "from_official_40": 6
+ },
+ "n_chases": 60943,
+ "n_players": 158,
+ "players_by_group": {
+  "DB": 80,
+  "DL": 78
+ },
+ "share_peak_above_vmax": 0.0,
+ "split_half": {
+  "pursuit_pct": {
+   "n": 115,
+   "r": 0.835,
+   "spearman_brown": 0.91
+  },
+  "raw_peak": {
+   "n": 115,
+   "r": 0.759,
+   "spearman_brown": 0.863
+  },
+  "ingame_ceiling": {
+   "n": 115,
+   "r": 0.707,
+   "spearman_brown": 0.828
+  },
+  "pursuit_pct_far_plays_only": {
+   "n": 97,
+   "r": 0.81,
+   "spearman_brown": 0.895
+  }
+ },
+ "mean_m": 0.493,
+ "player_sd_pts": 3.26,
+ "icc_single_chase": 0.0575,
+ "median_chases_per_player": 225,
+ "median_se_pts": 0.61,
+ "loaf_threshold_resid": -0.167,
+ "n_far_chases": 21514,
+ "loaf_share": 0.1,
+ "loaf_rate_split_half": {
+  "n": 108,
+  "r": 0.667
+ },
+ "corr_pursuit_loafrate": -0.787,
+ "early_sample": [
+  {
+   "N": 5,
+   "player_seasons": 207,
+   "a_comb": 0.196,
+   "b_ingame": 0.098,
+   "c_raw": 0.184
+  },
+  {
+   "N": 10,
+   "player_seasons": 202,
+   "a_comb": 0.192,
+   "b_ingame": 0.212,
+   "c_raw": 0.17
+  },
+  {
+   "N": 20,
+   "player_seasons": 194,
+   "a_comb": 0.297,
+   "b_ingame": 0.289,
+   "c_raw": 0.292
+  },
+  {
+   "N": 40,
+   "player_seasons": 179,
+   "a_comb": 0.312,
+   "b_ingame": 0.383,
+   "c_raw": 0.273
+  }
+ ],
+ "forward_tackles": {
+  "player_seasons": 126,
+  "r2_base": 0.291,
+  "p1": {
+   "dR2": 0.0083,
+   "ci95": [
+    0.0,
+    0.0562
+   ]
+  },
+  "g1": {
+   "dR2": 0.0112,
+   "ci95": [
+    0.0001,
+    0.0566
+   ]
+  },
+  "r1": {
+   "dR2": 0.0047,
+   "ci95": [
+    0.0,
+    0.0479
+   ]
+  },
+  "pursuit_coef": 0.08,
+  "pursuit_p": 0.238
+ },
+ "concurrent_far_tackle_r": {
+  "DB": 0.328,
+  "DL": 0.351
+ },
+ "ingame_ceiling_share_of_vmax": {
+  "DB": {
+   "count": 107.0,
+   "25%": 0.689,
+   "50%": 0.717,
+   "75%": 0.739
+  },
+  "DL": {
+   "count": 103.0,
+   "25%": 0.617,
+   "50%": 0.652,
+   "75%": 0.683
+  }
+ },
+ "corr_pursuit": {
+  "vmax": 0.019,
+  "weight": -0.247,
+  "draft_pick_spearman": 0.341
+ },
+ "m_by_game_snaps": {
+  "DB": {
+   "(0, 20]": 0.548,
+   "(20, 40]": 0.538,
+   "(40, 55]": 0.53,
+   "(55, 999]": 0.522
+  },
+  "DL": {
+   "(0, 20]": 0.479,
+   "(20, 40]": 0.438,
+   "(40, 55]": 0.426,
+   "(55, 999]": 0.417
+  }
+ },
+ "n_leaderboard_players": 102,
+ "ghost_examples": [
+  {
+   "label": "full effort",
+   "player": "Tyrique Stevenson",
+   "game_id": 2025010506,
+   "play_id": 744,
+   "m": 0.866,
+   "peak": 9.04,
+   "reach": 10.43,
+   "T": 2.8,
+   "d_end": 19.4,
+   "yards": 1,
+   "desc": "(4:00) (Shotgun) B.Melton right end to CHI 22 for 1 yard (T.Stevenson)."
+  },
+  {
+   "label": "loaf",
+   "player": "Tyrique Stevenson",
+   "game_id": 2023102201,
+   "play_id": 1281,
+   "m": 0.163,
+   "peak": 1.77,
+   "reach": 10.9,
+   "T": 4.9,
+   "d_end": 17.3,
+   "yards": 4,
+   "desc": "(11:05) J.Jacobs left guard to LV 27 for 4 yards (K.Gordon)."
+  }
+ ]
+}
