@@ -1,6 +1,9 @@
 {
- "n_forty_attempts": 793,
- "n_players_tracked_40": 418,
+ "agility_repeat": {
+  "a95": 0.63,
+  "brake": 0.68
+ },
+ "agility_attempts": 423,
  "repeat_vmax": {
   "DB": 0.92,
   "DL": 0.98,
@@ -8,818 +11,2028 @@
   "TE": 0.93,
   "WR": 0.89
  },
- "repeat_tau_rise": {
-  "DB": 0.2,
-  "DL": 0.61,
-  "OL": 0.66,
-  "TE": 0.27,
-  "WR": 0.15
- },
- "repeat_tau_fit": {
+ "repeat_tau": {
   "DB": 0.56,
   "DL": 0.63,
   "OL": 0.64,
   "TE": 0.43,
   "WR": 0.31
  },
- "tau_group_median": {
-  "DB": 1.139,
-  "DL": 1.136,
-  "OL": 1.169,
-  "TE": 1.166,
-  "WR": 1.143
+ "a_cod_median": {
+  "DB": 7.54,
+  "DL": 6.74,
+  "OL": 6.66,
+  "TE": 7.19,
+  "WR": 7.77
  },
- "tau_vs_ten_yd_split_r": {
-  "DB": 0.12,
-  "DL": 0.02,
-  "OL": 0.31,
-  "TE": -0.01,
-  "WR": -0.07
+ "tau_sensor_median": {
+  "DB": 1.14,
+  "DL": 1.14,
+  "OL": 1.17,
+  "TE": 1.17,
+  "WR": 1.14
  },
- "vmax_vs_forty_r": {
-  "DB": -0.8,
-  "DL": -0.98,
-  "OL": -0.9,
-  "TE": -0.91,
-  "WR": -0.81
+ "vmax_sensor_median": {
+  "DB": 11.01,
+  "DL": 10.19,
+  "OL": 9.4,
+  "TE": 10.48,
+  "WR": 11.09
  },
- "n_chases_dropped_penalty_fumble_lateral": 1589,
- "n_chases": 57735,
- "n_players": 155,
- "players_by_group": {
-  "DB": 78,
-  "DL": 77
+ "tau_stopwatch_median": {
+  "DB": 0.62,
+  "DL": 0.75,
+  "OL": 0.76,
+  "TE": 0.62,
+  "WR": 0.63
  },
- "n_peak_above_vmax": 0,
- "corr_peak_closing": 0.441,
- "n_closing_above_peak": 0,
- "max_peak_over_vmax": 0.964,
- "seasons_in_league": {
-  "1": 26694,
-  "2": 21725,
-  "3": 9316
+ "vmax_stopwatch_median": {
+  "DB": 10.32,
+  "DL": 9.87,
+  "OL": 9.1,
+  "TE": 9.83,
+  "WR": 10.43
  },
- "ptype_counts": {
-  "run": 33668,
-  "catch": 21452,
-  "scramble": 2588,
-  "other_pass": 27
+ "n_players_tracked_40": 418,
+ "n_forty_attempts": 793,
+ "tau_unsmoothed_median": {
+  "DB": 1.13,
+  "DL": 1.14,
+  "OL": 1.17,
+  "TE": 1.15,
+  "WR": 1.14
  },
- "job_counts": {
-  "DB": {
-   "deep_zone": 7205,
-   "man": 2764,
-   "pass_other": 54,
-   "run": 18812,
-   "rush": 361,
-   "under_zone": 3972
+ "n_reg_rows_dropped_penalty_etc": 16992,
+ "catches_by_cohort_receivers": 4906,
+ "catches_with_cohort_defender": 3666,
+ "true_chases": 4563,
+ "true_chase_defenders": 179,
+ "true_chase_games": 566,
+ "true_chases_by_role": {
+  "CB": 1465,
+  "EDGE": 1278,
+  "S": 1133,
+  "IDL": 681,
+  "other": 6
+ },
+ "true_chases_by_job": {
+  "rush": 1934,
+  "deep": 1301,
+  "zone": 766,
+  "man": 562
+ },
+ "combine_to_game_factor": 0.787,
+ "combine_to_game_factor_by_position": {
+  "DB": 0.83,
+  "DL": 0.736
+ },
+ "test_set": {
+  "chases": 3647,
+  "defenders": 148,
+  "tackles": 421,
+  "games": 544
+ },
+ "cv_logloss": {
+  "M0": 0.2185,
+  "g": 0.2009,
+  "sw": 0.2065,
+  "tr": 0.202,
+  "gsw": 0.2067,
+  "swv": 0.2022,
+  "ig": 0.1974,
+  "P0": 0.2085,
+  "P_g": 0.2086,
+  "P_sw": 0.2077,
+  "P_tr": 0.2084,
+  "P_gsw": 0.2076,
+  "Lg": 0.1889,
+  "Lsw": 0.1892,
+  "Ltr": 0.1911,
+  "Lgsw": 0.1892,
+  "Lig": 0.1824,
+  "Lcs": 0.1828,
+  "Lgs": 0.1838,
+  "Lpr": 0.1829,
+  "Lbl": 0.1832,
+  "Lc1": 0.1851,
+  "Lcap_i": 0.1836,
+  "Lcap_g": 0.1839,
+  "LR05": 0.1871,
+  "LR15": 0.1795,
+  "LRT3": 0.1771,
+  "P_cs": 0.2067
+ },
+ "cv_auc": {
+  "M0": 0.914,
+  "g": 0.9258,
+  "sw": 0.921,
+  "tr": 0.9252,
+  "gsw": 0.921,
+  "swv": 0.9249,
+  "ig": 0.9309,
+  "P0": 0.9161,
+  "P_g": 0.9153,
+  "P_sw": 0.9159,
+  "P_tr": 0.9155,
+  "P_gsw": 0.916,
+  "Lg": 0.9356,
+  "Lsw": 0.9364,
+  "Ltr": 0.9337,
+  "Lgsw": 0.9365,
+  "Lig": 0.9427,
+  "Lcs": 0.9426,
+  "Lgs": 0.9414,
+  "Lpr": 0.9423,
+  "Lbl": 0.9422,
+  "Lc1": 0.9401
+ },
+ "ladder": {
+  "M0_minus_g": {
+   "label": "ghost (position sensor profile) vs distance and time",
+   "diff": 0.01757,
+   "ci": [
+    0.01038,
+    0.0248
+   ],
+   "pct": 8.0,
+   "pct_ci": [
+    4.7,
+    11.4
+   ]
   },
-  "DL": {
-   "deep_zone": 0,
-   "man": 8,
-   "pass_other": 15,
-   "run": 14856,
-   "rush": 9244,
-   "under_zone": 444
+  "gsw_minus_g": {
+   "label": "sensor profile vs stopwatch-split profile (both position medians)",
+   "diff": 0.00575,
+   "ci": [
+    0.00177,
+    0.00997
+   ],
+   "pct": 2.8,
+   "pct_ci": [
+    0.9,
+    4.8
+   ]
+  },
+  "sw_minus_tr": {
+   "label": "his own sensor profile vs his own stopwatch-split profile",
+   "diff": 0.00458,
+   "ci": [
+    0.00097,
+    0.00832
+   ],
+   "pct": 2.2,
+   "pct_ci": [
+    0.5,
+    4.0
+   ]
+  },
+  "g_minus_tr": {
+   "label": "his own sensor profile vs position sensor profile",
+   "diff": -0.00102,
+   "ci": [
+    -0.00305,
+    0.00108
+   ],
+   "pct": -0.5,
+   "pct_ci": [
+    -1.5,
+    0.5
+   ]
+  },
+  "swv_minus_tr": {
+   "label": "his own sensor profile vs his stopwatch speed with sensor shape",
+   "diff": 0.00025,
+   "ci": [
+    -0.00133,
+    0.00192
+   ],
+   "pct": 0.1,
+   "pct_ci": [
+    -0.7,
+    0.9
+   ]
+  },
+  "ig_minus_tr": {
+   "label": "his own sensor profile vs his in-game top speed with sensor shape",
+   "diff": -0.00459,
+   "ci": [
+    -0.00739,
+    -0.00157
+   ],
+   "pct": -2.3,
+   "pct_ci": [
+    -3.7,
+    -0.8
+   ]
   }
  },
- "situation_model_r2": 0.409,
- "variance_components_pts2": {
-  "player": 7.74,
-  "game_within_player": 3.78,
-  "chase": 258.05
+ "close_n": 187,
+ "close_g_minus_tr": {
+  "diff": -0.00597,
+  "ci": [
+   -0.02965,
+   0.01981
+  ],
+  "pct": -1.7,
+  "pct_ci": [
+   -8.3,
+   5.5
+  ]
  },
- "mean_m": 0.327,
- "player_sd_pts": 2.78,
- "median_se_pts_150plus": 0.81,
- "split_half": {
-  "A": {
-   "r": 0.774,
-   "sb": 0.873,
+ "reach_g": {
+  "share_reachable": 0.197,
+  "tackle_rate_reachable": 0.379,
+  "tackle_rate_unreachable": 0.051,
+  "got_there_reachable": 0.617,
+  "got_there_unreachable": 0.09,
+  "n_reachable": 720,
+  "share_of_tackles_on_reachable": 0.648
+ },
+ "reach_tr": {
+  "share_reachable": 0.201,
+  "tackle_rate_reachable": 0.377,
+  "tackle_rate_unreachable": 0.049,
+  "got_there_reachable": 0.613,
+  "got_there_unreachable": 0.089,
+  "n_reachable": 734,
+  "share_of_tackles_on_reachable": 0.658
+ },
+ "by_job": {
+  "man": {
+   "chases": 453.0,
+   "reachable_pct": 29.8,
+   "got_there_if_reachable_pct": 75.6,
+   "tackle_if_reachable_pct": 52.6,
+   "tackle_if_not_pct": 3.8
+  },
+  "zone": {
+   "chases": 627.0,
+   "reachable_pct": 32.7,
+   "got_there_if_reachable_pct": 78.5,
+   "tackle_if_reachable_pct": 51.7,
+   "tackle_if_not_pct": 6.6
+  },
+  "deep": {
+   "chases": 1112.0,
+   "reachable_pct": 27.6,
+   "got_there_if_reachable_pct": 71.3,
+   "tackle_if_reachable_pct": 40.7,
+   "tackle_if_not_pct": 6.5
+  },
+  "rush": {
+   "chases": 1455.0,
+   "reachable_pct": 7.4,
+   "got_there_if_reachable_pct": 38.9,
+   "tackle_if_reachable_pct": 14.8,
+   "tackle_if_not_pct": 0.8
+  }
+ },
+ "coverage": {
+  "chases": 2192,
+  "reachable": 647,
+  "got_there_if_reachable": 0.745,
+  "tackle_if_reachable": 0.467,
+  "tackle_if_not": 0.06,
+  "share_of_coverage_tackles_on_reachable": 0.766
+ },
+ "ghost_conservative": {
+  "unreachable": 2892,
+  "got_there_anyway": 184,
+  "median_start_yd_of_those": 9.6
+ },
+ "film_queue": {
+  "plays": 96,
+  "defenders": 46,
+  "per_team_game": 0.131,
+  "share_of_cov_reachable_0p5": 0.178,
+  "yac_median": 6.0,
+  "yac_median_same_spare_got_there": 4.0,
+  "n_cov_clear_chances": 538,
+  "closest_median_yd": 3.1,
+  "unique_plays": 92,
+  "share_of_coverage_plays": 0.057,
+  "share_of_coverage_yac": 0.072,
+  "coverage_plays": 1622
+ },
+ "ladder_coverage_only": {
+  "M0_minus_g": {
+   "diff": 0.01766,
    "ci": [
-    0.676,
-    0.846
+    0.00674,
+    0.02976
    ],
-   "diff_A_minus": [
+   "pct": 5.8,
+   "pct_ci": [
+    2.2,
+    9.8
+   ]
+  },
+  "M0_minus_tr": {
+   "diff": 0.01639,
+   "ci": [
+    0.00586,
+    0.0277
+   ],
+   "pct": 5.4,
+   "pct_ci": [
+    1.9,
+    9.2
+   ]
+  },
+  "gsw_minus_g": {
+   "diff": 0.00836,
+   "ci": [
+    0.00277,
+    0.01459
+   ],
+   "pct": 2.9,
+   "pct_ci": [
+    0.9,
+    5.0
+   ]
+  },
+  "sw_minus_tr": {
+   "diff": 0.00717,
+   "ci": [
+    0.00202,
+    0.01268
+   ],
+   "pct": 2.4,
+   "pct_ci": [
+    0.7,
+    4.3
+   ]
+  },
+  "g_minus_tr": {
+   "diff": -0.00127,
+   "ci": [
+    -0.00434,
+    0.00201
+   ],
+   "pct": -0.4,
+   "pct_ci": [
+    -1.5,
+    0.7
+   ]
+  },
+  "n": 2192
+ },
+ "ladder_at_catch": {
+  "P0_minus_P_g": {
+   "diff": -0.00018,
+   "ci": [
+    -0.00128,
+    0.00089
+   ],
+   "pct": -0.1,
+   "pct_ci": [
+    -0.6,
+    0.4
+   ]
+  },
+  "P0_minus_P_tr": {
+   "diff": 2e-05,
+   "ci": [
+    -0.00136,
+    0.00115
+   ],
+   "pct": 0.0,
+   "pct_ci": [
+    -0.7,
+    0.6
+   ]
+  },
+  "P_gsw_minus_P_g": {
+   "diff": -0.00105,
+   "ci": [
+    -0.00256,
+    0.00043
+   ],
+   "pct": -0.5,
+   "pct_ci": [
+    -1.2,
+    0.2
+   ]
+  },
+  "P_sw_minus_P_tr": {
+   "diff": -0.00076,
+   "ci": [
+    -0.0021,
+    0.00065
+   ],
+   "pct": -0.4,
+   "pct_ci": [
+    -1.0,
+    0.3
+   ]
+  },
+  "P_g_minus_P_tr": {
+   "diff": 0.0002,
+   "ci": [
+    -0.00057,
+    0.00097
+   ],
+   "pct": 0.1,
+   "pct_ci": [
+    -0.3,
+    0.5
+   ]
+  }
+ },
+ "ladder_at_catch_coverage": {
+  "P0_minus_P_g": {
+   "diff": -0.0009,
+   "ci": [
+    -0.00257,
+    0.00072
+   ],
+   "pct": -0.3,
+   "pct_ci": [
+    -0.8,
+    0.2
+   ]
+  },
+  "P0_minus_P_tr": {
+   "diff": -0.00082,
+   "ci": [
+    -0.00286,
+    0.00112
+   ],
+   "pct": -0.3,
+   "pct_ci": [
+    -0.9,
+    0.4
+   ]
+  },
+  "P_sw_minus_P_tr": {
+   "diff": -0.00111,
+   "ci": [
+    -0.00341,
+    0.00124
+   ],
+   "pct": -0.4,
+   "pct_ci": [
+    -1.1,
+    0.4
+   ]
+  }
+ },
+ "ladder_lead": {
+  "M0_minus_Lg": {
+   "diff": 0.02965,
+   "ci": [
+    0.02143,
+    0.03829
+   ],
+   "pct": 13.6,
+   "pct_ci": [
+    9.8,
+    17.5
+   ]
+  },
+  "M0_minus_Ltr": {
+   "diff": 0.02741,
+   "ci": [
+    0.01998,
+    0.03607
+   ],
+   "pct": 12.5,
+   "pct_ci": [
+    9.1,
+    16.5
+   ]
+  },
+  "g_minus_Lg": {
+   "diff": 0.01208,
+   "ci": [
+    0.00479,
+    0.01969
+   ],
+   "pct": 6.0,
+   "pct_ci": [
+    2.4,
+    9.8
+   ]
+  },
+  "tr_minus_Ltr": {
+   "diff": 0.01086,
+   "ci": [
+    0.0027,
+    0.01851
+   ],
+   "pct": 5.4,
+   "pct_ci": [
+    1.3,
+    9.2
+   ]
+  },
+  "Lgsw_minus_Lg": {
+   "diff": 0.00034,
+   "ci": [
+    -0.00405,
+    0.00457
+   ],
+   "pct": 0.2,
+   "pct_ci": [
+    -2.1,
+    2.4
+   ]
+  },
+  "Lsw_minus_Ltr": {
+   "diff": -0.00192,
+   "ci": [
+    -0.00647,
+    0.00255
+   ],
+   "pct": -1.0,
+   "pct_ci": [
+    -3.4,
+    1.3
+   ]
+  },
+  "Lg_minus_Ltr": {
+   "diff": -0.00224,
+   "ci": [
+    -0.00434,
+    -7e-05
+   ],
+   "pct": -1.2,
+   "pct_ci": [
+    -2.3,
+    -0.0
+   ]
+  },
+  "Lig_minus_Ltr": {
+   "diff": -0.00869,
+   "ci": [
+    -0.01236,
+    -0.00487
+   ],
+   "pct": -4.8,
+   "pct_ci": [
+    -6.8,
+    -2.7
+   ]
+  }
+ },
+ "ladder_lead_coverage": {
+  "M0_minus_Ltr": {
+   "diff": 0.02924,
+   "ci": [
+    0.0169,
+    0.0434
+   ],
+   "pct": 9.7,
+   "pct_ci": [
+    5.6,
+    14.4
+   ]
+  },
+  "Lsw_minus_Ltr": {
+   "diff": 0.00034,
+   "ci": [
+    -0.00641,
+    0.00708
+   ],
+   "pct": 0.1,
+   "pct_ci": [
+    -2.3,
+    2.6
+   ]
+  },
+  "Lg_minus_Ltr": {
+   "diff": -0.00371,
+   "ci": [
+    -0.00701,
+    -0.00029
+   ],
+   "pct": -1.4,
+   "pct_ci": [
+    -2.6,
+    -0.1
+   ]
+  }
+ },
+ "ghost_variants": {
+  "pure_own": {
+   "share_reachable": 0.201,
+   "share_of_tackles_on_reachable": 0.658,
+   "tackle_rate_reachable": 0.377,
+   "tackle_rate_unreachable": 0.049,
+   "got_there_unreachable": 0.089
+  },
+  "lead_own": {
+   "share_reachable": 0.276,
+   "share_of_tackles_on_reachable": 0.829,
+   "tackle_rate_reachable": 0.347,
+   "tackle_rate_unreachable": 0.027,
+   "got_there_unreachable": 0.052
+  },
+  "pure_pos": {
+   "share_reachable": 0.197,
+   "share_of_tackles_on_reachable": 0.648,
+   "tackle_rate_reachable": 0.379,
+   "tackle_rate_unreachable": 0.051,
+   "got_there_unreachable": 0.09
+  },
+  "lead_pos": {
+   "share_reachable": 0.271,
+   "share_of_tackles_on_reachable": 0.819,
+   "tackle_rate_reachable": 0.349,
+   "tackle_rate_unreachable": 0.029,
+   "got_there_unreachable": 0.053
+  }
+ },
+ "combine_game_speed": {
+  "DB": {
+   "n": 75,
+   "r": 0.215,
+   "slope": 0.352,
+   "median_ratio": 0.83
+  },
+  "DL": {
+   "n": 76,
+   "r": 0.664,
+   "slope": 0.683,
+   "median_ratio": 0.736
+  }
+ },
+ "ladder_cs": {
+  "M0_minus_Lcs": {
+   "diff": 0.03567,
+   "ci": [
+    0.02679,
+    0.04481
+   ],
+   "pct": 16.3,
+   "pct_ci": [
+    12.3,
+    20.5
+   ]
+  },
+  "Ltr_minus_Lcs": {
+   "diff": 0.00825,
+   "ci": [
+    0.00417,
+    0.01245
+   ],
+   "pct": 4.3,
+   "pct_ci": [
+    2.2,
+    6.5
+   ]
+  },
+  "Lgs_minus_Lcs": {
+   "diff": 0.00094,
+   "ci": [
+    -0.00064,
+    0.0025
+   ],
+   "pct": 0.5,
+   "pct_ci": [
+    -0.4,
+    1.4
+   ]
+  },
+  "Lpr_minus_Lcs": {
+   "diff": 0.0001,
+   "ci": [
+    -0.00178,
+    0.00206
+   ],
+   "pct": 0.1,
+   "pct_ci": [
+    -1.0,
+    1.1
+   ]
+  },
+  "Lig_minus_Lcs": {
+   "diff": -0.00043,
+   "ci": [
+    -0.00228,
+    0.00139
+   ],
+   "pct": -0.2,
+   "pct_ci": [
+    -1.3,
+    0.8
+   ]
+  },
+  "Lg_minus_Lcs": {
+   "diff": 0.00602,
+   "ci": [
+    0.00138,
+    0.01029
+   ],
+   "pct": 3.2,
+   "pct_ci": [
+    0.7,
+    5.4
+   ]
+  },
+  "Lc1_minus_Lcs": {
+   "diff": 0.00223,
+   "ci": [
+    2e-05,
+    0.00445
+   ],
+   "pct": 1.2,
+   "pct_ci": [
     0.0,
-    0.0
+    2.4
+   ]
+  }
+ },
+ "ladder_cs_coverage": {
+  "M0_minus_Lcs": {
+   "diff": 0.0373,
+   "ci": [
+    0.02333,
+    0.05205
+   ],
+   "pct": 12.3,
+   "pct_ci": [
+    7.7,
+    17.2
    ]
   },
-  "P": {
-   "r": 0.823,
-   "sb": 0.903,
+  "Lgs_minus_Lcs": {
+   "diff": 0.00024,
    "ci": [
-    0.761,
-    0.877
+    -0.00204,
+    0.00245
    ],
-   "diff_A_minus": [
-    -0.139,
-    0.024
+   "pct": 0.1,
+   "pct_ci": [
+    -0.8,
+    0.9
+   ]
+  }
+ },
+ "rookie_prior": {
+  "all": {
+   "combine_vs_prior_game": {
+    "diff": 0.0001,
+    "ci": [
+     -0.00192,
+     0.00209
+    ],
+    "pct": 0.1,
+    "pct_ci": [
+     -1.0,
+     1.1
+    ]
+   },
+   "blend_vs_combine": {
+    "diff": -0.00032,
+    "ci": [
+     -0.00198,
+     0.00133
+    ],
+    "pct": -0.2,
+    "pct_ci": [
+     -1.1,
+     0.7
+    ]
+   },
+   "blend_vs_prior_game": {
+    "diff": -0.00022,
+    "ci": [
+     -0.00159,
+     0.00108
+    ],
+    "pct": -0.1,
+    "pct_ci": [
+     -0.9,
+     0.6
+    ]
+   },
+   "blend_vs_full_season_game": {
+    "diff": -0.00075,
+    "ci": [
+     -0.00223,
+     0.00062
+    ],
+    "pct": -0.4,
+    "pct_ci": [
+     -1.2,
+     0.3
+    ]
+   },
+   "blend_vs_own_sensor": {
+    "diff": 0.00793,
+    "ci": [
+     0.0035,
+     0.01218
+    ],
+    "pct": 4.2,
+    "pct_ci": [
+     1.8,
+     6.4
+    ]
+   }
+  },
+  "under 200": {
+   "n": 953,
+   "defenders": 148,
+   "tackles": 104,
+   "combine_vs_prior_game": {
+    "diff": -0.00058,
+    "ci": [
+     -0.00448,
+     0.00331
+    ],
+    "pct": -0.3,
+    "pct_ci": [
+     -2.6,
+     1.9
+    ]
+   },
+   "blend_vs_combine": {
+    "diff": 0.00074,
+    "ci": [
+     -0.00231,
+     0.00375
+    ],
+    "pct": 0.4,
+    "pct_ci": [
+     -1.3,
+     2.1
+    ]
+   },
+   "blend_vs_prior_game": {
+    "diff": 0.00017,
+    "ci": [
+     -0.00269,
+     0.00293
+    ],
+    "pct": 0.1,
+    "pct_ci": [
+     -1.5,
+     1.7
+    ]
+   },
+   "own_sensor_vs_prior_game": {
+    "diff": -0.00443,
+    "ci": [
+     -0.01273,
+     0.00415
+    ],
+    "pct": -2.5,
+    "pct_ci": [
+     -7.3,
+     2.4
+    ]
+   },
+   "position_combine_vs_prior_game": {
+    "diff": -0.0,
+    "ci": [
+     -0.00413,
+     0.00378
+    ],
+    "pct": -0.0,
+    "pct_ci": [
+     -2.4,
+     2.2
+    ]
+   },
+   "combine_pooled_factor_vs_prior_game": {
+    "diff": -0.00029,
+    "ci": [
+     -0.00599,
+     0.00501
+    ],
+    "pct": -0.2,
+    "pct_ci": [
+     -3.4,
+     2.9
+    ]
+   },
+   "own_vs_position_combine": {
+    "diff": -0.00057,
+    "ci": [
+     -0.00412,
+     0.00295
+    ],
+    "pct": -0.3,
+    "pct_ci": [
+     -2.4,
+     1.7
+    ]
+   }
+  },
+  "200-600": {
+   "n": 1235,
+   "defenders": 94,
+   "tackles": 147,
+   "combine_vs_prior_game": {
+    "diff": 0.00176,
+    "ci": [
+     -0.00159,
+     0.00511
+    ],
+    "pct": 0.9,
+    "pct_ci": [
+     -0.8,
+     2.5
+    ]
+   },
+   "blend_vs_combine": {
+    "diff": -0.00165,
+    "ci": [
+     -0.00413,
+     0.00075
+    ],
+    "pct": -0.8,
+    "pct_ci": [
+     -2.1,
+     0.4
+    ]
+   },
+   "blend_vs_prior_game": {
+    "diff": 0.00011,
+    "ci": [
+     -0.00267,
+     0.0029
+    ],
+    "pct": 0.1,
+    "pct_ci": [
+     -1.3,
+     1.4
+    ]
+   },
+   "own_sensor_vs_prior_game": {
+    "diff": -0.00847,
+    "ci": [
+     -0.01588,
+     -0.00142
+    ],
+    "pct": -4.2,
+    "pct_ci": [
+     -7.9,
+     -0.7
+    ]
+   },
+   "position_combine_vs_prior_game": {
+    "diff": -0.00081,
+    "ci": [
+     -0.00503,
+     0.0035
+    ],
+    "pct": -0.4,
+    "pct_ci": [
+     -2.5,
+     1.7
+    ]
+   },
+   "combine_pooled_factor_vs_prior_game": {
+    "diff": -0.0028,
+    "ci": [
+     -0.00778,
+     0.00204
+    ],
+    "pct": -1.4,
+    "pct_ci": [
+     -3.9,
+     1.0
+    ]
+   },
+   "own_vs_position_combine": {
+    "diff": 0.00257,
+    "ci": [
+     0.00021,
+     0.00473
+    ],
+    "pct": 1.3,
+    "pct_ci": [
+     0.1,
+     2.3
+    ]
+   }
+  },
+  "600+": {
+   "n": 1459,
+   "defenders": 48,
+   "tackles": 170,
+   "combine_vs_prior_game": {
+    "diff": -0.00086,
+    "ci": [
+     -0.00337,
+     0.00184
+    ],
+    "pct": -0.5,
+    "pct_ci": [
+     -1.9,
+     1.1
+    ]
+   },
+   "blend_vs_combine": {
+    "diff": 0.0001,
+    "ci": [
+     -0.00252,
+     0.00259
+    ],
+    "pct": 0.1,
+    "pct_ci": [
+     -1.4,
+     1.5
+    ]
+   },
+   "blend_vs_prior_game": {
+    "diff": -0.00076,
+    "ci": [
+     -0.00175,
+     0.00018
+    ],
+    "pct": -0.4,
+    "pct_ci": [
+     -1.0,
+     0.1
+    ]
+   },
+   "own_sensor_vs_prior_game": {
+    "diff": -0.01032,
+    "ci": [
+     -0.01668,
+     -0.00436
+    ],
+    "pct": -6.0,
+    "pct_ci": [
+     -9.6,
+     -2.5
+    ]
+   },
+   "position_combine_vs_prior_game": {
+    "diff": -0.00141,
+    "ci": [
+     -0.00378,
+     0.00089
+    ],
+    "pct": -0.8,
+    "pct_ci": [
+     -2.2,
+     0.5
+    ]
+   },
+   "combine_pooled_factor_vs_prior_game": {
+    "diff": -0.00275,
+    "ci": [
+     -0.00682,
+     0.00154
+    ],
+    "pct": -1.6,
+    "pct_ci": [
+     -3.9,
+     0.9
+    ]
+   },
+   "own_vs_position_combine": {
+    "diff": 0.00054,
+    "ci": [
+     -0.00181,
+     0.00292
+    ],
+    "pct": 0.3,
+    "pct_ci": [
+     -1.0,
+     1.7
+    ]
+   }
+  },
+  "median_prior_plays": 439.0,
+  "share_zero_prior": 0.029
+ },
+ "horizon": {
+  "1.0": {
+   "n": 2988,
+   "defenders": 144,
+   "tackles": 174,
+   "logloss": {
+    "B": 0.1785,
+    "B_g1tr": 0.1768,
+    "B_g1cs": 0.1727,
+    "S": 0.1481,
+    "S_g2tr": 0.1493,
+    "S_g2cs": 0.1486,
+    "S_g12cs": 0.1499
+   },
+   "auc": {
+    "B": 0.8462,
+    "B_g1tr": 0.8507,
+    "B_g1cs": 0.8591,
+    "S": 0.9062,
+    "S_g2tr": 0.9034,
+    "S_g2cs": 0.9049,
+    "S_g12cs": 0.9034
+   },
+   "ladder": {
+    "B_minus_B_g1cs": {
+     "diff": 0.00578,
+     "ci": [
+      0.00124,
+      0.01041
+     ],
+     "pct": 3.2,
+     "pct_ci": [
+      0.7,
+      5.8
+     ]
+    },
+    "B_minus_B_g1tr": {
+     "diff": 0.00171,
+     "ci": [
+      -0.00082,
+      0.00431
+     ],
+     "pct": 1.0,
+     "pct_ci": [
+      -0.5,
+      2.4
+     ]
+    },
+    "S_minus_S_g2cs": {
+     "diff": -0.00051,
+     "ci": [
+      -0.00159,
+      0.00046
+     ],
+     "pct": -0.3,
+     "pct_ci": [
+      -1.1,
+      0.3
+     ]
+    },
+    "S_minus_S_g2tr": {
+     "diff": -0.00118,
+     "ci": [
+      -0.00357,
+      0.00081
+     ],
+     "pct": -0.8,
+     "pct_ci": [
+      -2.4,
+      0.5
+     ]
+    },
+    "S_minus_S_g12cs": {
+     "diff": -0.00177,
+     "ci": [
+      -0.00303,
+      -0.00054
+     ],
+     "pct": -1.2,
+     "pct_ci": [
+      -2.0,
+      -0.4
+     ]
+    },
+    "B_minus_S": {
+     "diff": 0.03038,
+     "ci": [
+      0.02037,
+      0.04192
+     ],
+     "pct": 17.0,
+     "pct_ci": [
+      11.4,
+      23.5
+     ]
+    }
+   },
+   "ladder_coverage": {
+    "B_minus_B_g1cs": {
+     "diff": 0.00782,
+     "ci": [
+      0.00069,
+      0.01511
+     ],
+     "pct": 2.9,
+     "pct_ci": [
+      0.3,
+      5.7
+     ]
+    },
+    "S_minus_S_g2cs": {
+     "diff": -0.00062,
+     "ci": [
+      -0.00248,
+      0.00094
+     ],
+     "pct": -0.3,
+     "pct_ci": [
+      -1.1,
+      0.4
+     ]
+    }
+   },
+   "n_coverage": 1690,
+   "ghost1_combine": {
+    "share": 0.529,
+    "tackle_rate_chance": 0.092,
+    "tackle_rate_not": 0.021,
+    "share_of_tackles_on_chances": 0.833,
+    "got_there_chance": 0.203,
+    "got_there_not": 0.042
+   },
+   "ghost2_combine": {
+    "share": 0.484,
+    "tackle_rate_chance": 0.106,
+    "tackle_rate_not": 0.014,
+    "share_of_tackles_on_chances": 0.879,
+    "got_there_chance": 0.23,
+    "got_there_not": 0.03
+   },
+   "ghost1_combine_coverage": {
+    "n": 1690,
+    "share": 0.645,
+    "tackle_rate_chance": 0.116,
+    "tackle_rate_not": 0.045,
+    "share_of_tackles_on_chances": 0.824
+   }
+  },
+  "1.5": {
+   "n": 2047,
+   "defenders": 138,
+   "tackles": 105,
+   "logloss": {
+    "B": 0.1765,
+    "B_g1tr": 0.1751,
+    "B_g1cs": 0.1723,
+    "S": 0.1397,
+    "S_g2tr": 0.1421,
+    "S_g2cs": 0.1407,
+    "S_g12cs": 0.142
+   },
+   "auc": {
+    "B": 0.805,
+    "B_g1tr": 0.8154,
+    "B_g1cs": 0.8245,
+    "S": 0.9034,
+    "S_g2tr": 0.8985,
+    "S_g2cs": 0.9017,
+    "S_g12cs": 0.9007
+   },
+   "ladder": {
+    "B_minus_B_g1cs": {
+     "diff": 0.0042,
+     "ci": [
+      -0.00031,
+      0.00844
+     ],
+     "pct": 2.4,
+     "pct_ci": [
+      -0.2,
+      4.8
+     ]
+    },
+    "B_minus_B_g1tr": {
+     "diff": 0.00138,
+     "ci": [
+      -0.00188,
+      0.00481
+     ],
+     "pct": 0.8,
+     "pct_ci": [
+      -1.1,
+      2.7
+     ]
+    },
+    "S_minus_S_g2cs": {
+     "diff": -0.001,
+     "ci": [
+      -0.0041,
+      0.00164
+     ],
+     "pct": -0.7,
+     "pct_ci": [
+      -2.9,
+      1.2
+     ]
+    },
+    "S_minus_S_g2tr": {
+     "diff": -0.00242,
+     "ci": [
+      -0.00716,
+      0.00105
+     ],
+     "pct": -1.7,
+     "pct_ci": [
+      -5.1,
+      0.8
+     ]
+    },
+    "S_minus_S_g12cs": {
+     "diff": -0.00232,
+     "ci": [
+      -0.00673,
+      0.00104
+     ],
+     "pct": -1.7,
+     "pct_ci": [
+      -4.8,
+      0.7
+     ]
+    },
+    "B_minus_S": {
+     "diff": 0.03685,
+     "ci": [
+      0.02482,
+      0.05045
+     ],
+     "pct": 20.9,
+     "pct_ci": [
+      14.1,
+      28.6
+     ]
+    }
+   },
+   "ladder_coverage": {
+    "B_minus_B_g1cs": {
+     "diff": 0.0047,
+     "ci": [
+      -0.0027,
+      0.01207
+     ],
+     "pct": 1.8,
+     "pct_ci": [
+      -1.0,
+      4.6
+     ]
+    },
+    "S_minus_S_g2cs": {
+     "diff": -0.00215,
+     "ci": [
+      -0.00763,
+      0.00229
+     ],
+     "pct": -1.0,
+     "pct_ci": [
+      -3.7,
+      1.1
+     ]
+    }
+   },
+   "n_coverage": 1112,
+   "ghost1_combine": {
+    "share": 0.573,
+    "tackle_rate_chance": 0.068,
+    "tackle_rate_not": 0.029,
+    "share_of_tackles_on_chances": 0.762,
+    "got_there_chance": 0.169,
+    "got_there_not": 0.058
+   },
+   "ghost2_combine": {
+    "share": 0.501,
+    "tackle_rate_chance": 0.091,
+    "tackle_rate_not": 0.012,
+    "share_of_tackles_on_chances": 0.886,
+    "got_there_chance": 0.215,
+    "got_there_not": 0.027
+   },
+   "ghost1_combine_coverage": {
+    "n": 1112,
+    "share": 0.684,
+    "tackle_rate_chance": 0.085,
+    "tackle_rate_not": 0.063,
+    "share_of_tackles_on_chances": 0.747
+   }
+  }
+ },
+ "frozen": {
+  "factor_2023_24": {
+   "DB": 0.83,
+   "DL": 0.737
+  },
+  "auc_M0": 0.9112,
+  "auc_Lfz": 0.9429,
+  "test_chases": 2226,
+  "test_defenders": 122,
+  "test_tackles": 249,
+  "train_chases": 1421,
+  "whole_play": {
+   "diff": 0.03535,
+   "ci": [
+    0.02505,
+    0.04485
+   ],
+   "pct": 16.4,
+   "pct_ci": [
+    11.6,
+    20.8
    ]
   },
-  "B": {
-   "r": 0.784,
-   "sb": 0.879,
+  "whole_play_coverage": {
+   "diff": 0.03524,
    "ci": [
-    0.694,
-    0.855
+    0.0205,
+    0.05104
    ],
-   "diff_A_minus": [
-    -0.021,
-    -0.001
+   "pct": 11.9,
+   "pct_ci": [
+    6.9,
+    17.2
    ]
   },
-  "C": {
-   "r": 0.777,
-   "sb": 0.874,
+  "whole_play_2025_rookies": {
+   "diff": 0.03381,
    "ci": [
-    0.681,
-    0.847
+    0.01406,
+    0.05099
    ],
-   "diff_A_minus": [
-    -0.013,
-    0.006
+   "pct": 13.8,
+   "pct_ci": [
+    5.7,
+    20.8
    ]
   },
-  "D": {
-   "r": 0.583,
-   "sb": 0.736,
+  "n_2025_rookie_chases": 595,
+  "n_2025_rookies": 41,
+  "horizon_1s": {
+   "diff": 0.00746,
    "ci": [
-    0.45,
-    0.697
+    0.00291,
+    0.0122
    ],
-   "diff_A_minus": [
-    0.122,
+   "pct": 4.3,
+   "pct_ci": [
+    1.7,
+    7.0
+   ]
+  },
+  "horizon_test_chases": 1828,
+  "horizon_test_tackles": 100
+ },
+ "physics": {
+  "cap_binds_share": 0.022,
+  "uncapped_vs_cap_position": {
+   "diff": -0.00104,
+   "ci": [
+    -0.00234,
+    0.00014
+   ],
+   "pct": -0.6,
+   "pct_ci": [
+    -1.3,
+    0.1
+   ]
+  },
+  "cap_position_vs_cap_own": {
+   "diff": 0.00028,
+   "ci": [
+    -0.00054,
+    0.00111
+   ],
+   "pct": 0.1,
+   "pct_ci": [
+    -0.3,
+    0.6
+   ]
+  },
+  "M0_vs_cap_own": {
+   "diff": 0.0349,
+   "ci": [
+    0.02585,
+    0.04441
+   ],
+   "pct": 16.0,
+   "pct_ci": [
+    11.8,
+    20.3
+   ]
+  },
+  "chance_share_capped": 0.2,
+  "chance_share_uncapped": 0.207,
+  "M0_vs_R05": {
+   "diff": 0.03145,
+   "ci": [
+    0.02377,
+    0.04015
+   ],
+   "pct": 14.4,
+   "pct_ci": [
+    10.9,
+    18.4
+   ]
+  },
+  "M0_vs_delay03": {
+   "diff": 0.04144,
+   "ci": [
+    0.03172,
+    0.05165
+   ],
+   "pct": 19.0,
+   "pct_ci": [
+    14.5,
+    23.6
+   ]
+  },
+  "delay03_vs_chance": {
+   "diff": -0.00577,
+   "ci": [
+    -0.0095,
+    -0.00193
+   ],
+   "pct": -3.3,
+   "pct_ci": [
+    -5.4,
+    -1.1
+   ]
+  },
+  "chance_share_delay03": 0.183,
+  "M0_vs_R15": {
+   "diff": 0.03904,
+   "ci": [
+    0.02981,
+    0.04886
+   ],
+   "pct": 17.9,
+   "pct_ci": [
+    13.6,
+    22.4
+   ]
+  },
+  "M0_vs_R10": {
+   "diff": 0.03567,
+   "ci": [
+    0.02695,
+    0.04475
+   ],
+   "pct": 16.3,
+   "pct_ci": [
+    12.3,
+    20.5
+   ]
+  },
+  "at_catch_chance_ghost": {
+   "diff": 0.00176,
+   "ci": [
+    -0.0005,
+    0.00407
+   ],
+   "pct": 0.8,
+   "pct_ci": [
+    -0.2,
+    2.0
+   ]
+  }
+ },
+ "roe_split_half": {
+  "n": 68,
+  "r": 0.099,
+  "ci": [
+   -0.087,
+   0.276
+  ]
+ },
+ "tackles_over_expected_split_half": {
+  "n": 68,
+  "r": -0.008,
+  "ci": [
+   -0.306,
+   0.336
+  ]
+ },
+ "raw_reach_split_half": {
+  "n": 68,
+  "r": 0.731,
+  "ci": [
+   0.607,
+   0.834
+  ]
+ },
+ "roe_player_sd_pts": 1.21,
+ "roe_n_players_20plus": 68,
+ "roe_vs_chases_per_game_spearman": 0.244,
+ "roe_vs_pick_spearman": 0.017,
+ "roe_role_means_pts": {
+  "CB": 0.03,
+  "EDGE": 0.03,
+  "IDL": -0.07,
+  "S": 0.01
+ },
+ "roe_role_n": {
+  "CB": 26,
+  "S": 16,
+  "EDGE": 15,
+  "IDL": 11
+ },
+ "angle_speed": {
+  "n_chases": 3349,
+  "angle_split_half": {
+   "n": 65,
+   "r": 0.378,
+   "ci": [
+    0.094,
+    0.553
+   ]
+  },
+  "speed_split_half": {
+   "n": 65,
+   "r": 0.467,
+   "ci": [
+    0.228,
+    0.648
+   ]
+  },
+  "raw_angle_split_half": {
+   "n": 65,
+   "r": 0.438,
+   "ci": [
+    0.17,
+    0.626
+   ]
+  },
+  "raw_speed_split_half": {
+   "n": 65,
+   "r": 0.726,
+   "ci": [
+    0.612,
+    0.82
+   ]
+  },
+  "n_clear_chances_missed_made": [
+   95,
+   334
+  ],
+  "share_angle_over_30_missed_vs_made": [
+   0.432,
+   0.177
+  ],
+  "median_angle_missed_vs_made": [
+   25.8,
+   14.7
+  ],
+  "clear_chances_all_missed": [
+   538,
+   96
+  ],
+  "clear_chances_measurable_note": "angle and speed need 3+ frames above 2 yd/s before he got there",
+  "median_angle_min_missed_vs_made": [
+   19.5,
+   12.6
+  ],
+  "share_angle_min_over_30_missed_vs_made": [
+   0.347,
+   0.093
+  ],
+  "median_speed_share_missed_vs_made": [
+   0.51,
+   0.68
+  ],
+  "player_sd_angle_deg": 4.34,
+  "player_sd_speed_share": 0.031,
+  "angle_vs_speed_player_spearman": -0.029
+ },
+ "traits_predict_other_half_conversion": {
+  "angle": {
+   "n": 58,
+   "r": 0.042,
+   "ci": [
+    -0.126,
+    0.197
+   ]
+  },
+  "speed": {
+   "n": 58,
+   "r": 0.132,
+   "ci": [
+    -0.058,
+    0.321
+   ]
+  },
+  "note": "outcome: reach over expected on chances, other half of his games"
+ },
+ "combine_vs_traits": {
+  "ang_vmax": {
+   "n": 65,
+   "rho": 0.157,
+   "ci": [
+    -0.084,
+    0.384
+   ]
+  },
+  "ang_tau": {
+   "n": 65,
+   "rho": 0.193,
+   "ci": [
+    -0.054,
+    0.442
+   ]
+  },
+  "ang_ten_yd_split": {
+   "n": 65,
+   "rho": -0.041,
+   "ci": [
+    -0.271,
+    0.199
+   ]
+  },
+  "ang_short_shuttle": {
+   "n": 22,
+   "rho": -0.401,
+   "ci": [
+    -0.7,
+    -0.022
+   ]
+  },
+  "ang_a_cod": {
+   "n": 26,
+   "rho": 0.123,
+   "ci": [
+    -0.308,
+    0.489
+   ]
+  },
+  "ang_brake_cod": {
+   "n": 26,
+   "rho": 0.283,
+   "ci": [
+    -0.096,
+    0.581
+   ]
+  },
+  "ang_broad_jump": {
+   "n": 54,
+   "rho": -0.002,
+   "ci": [
+    -0.274,
+    0.242
+   ]
+  },
+  "spd_vmax": {
+   "n": 65,
+   "rho": -0.03,
+   "ci": [
+    -0.276,
+    0.221
+   ]
+  },
+  "spd_tau": {
+   "n": 65,
+   "rho": 0.079,
+   "ci": [
+    -0.182,
+    0.317
+   ]
+  },
+  "spd_ten_yd_split": {
+   "n": 65,
+   "rho": -0.139,
+   "ci": [
+    -0.403,
+    0.125
+   ]
+  },
+  "spd_short_shuttle": {
+   "n": 22,
+   "rho": -0.189,
+   "ci": [
+    -0.602,
     0.269
    ]
   },
-  "E": {
-   "r": 0.786,
-   "sb": 0.88,
+  "spd_a_cod": {
+   "n": 26,
+   "rho": 0.108,
    "ci": [
-    0.696,
-    0.853
-   ],
-   "diff_A_minus": [
-    -0.033,
-    0.009
+    -0.267,
+    0.505
+   ]
+  },
+  "spd_brake_cod": {
+   "n": 26,
+   "rho": 0.211,
+   "ci": [
+    -0.24,
+    0.629
+   ]
+  },
+  "spd_broad_jump": {
+   "n": 54,
+   "rho": 0.182,
+   "ci": [
+    -0.082,
+    0.42
    ]
   }
  },
- "split_half_n": 116,
- "cold_start": [
+ "endspot_error": {
+  "n": 1993,
+  "median_downfield": 0.96,
+  "median_across": 3.64,
+  "median": 4.03,
+  "p90": 9.96,
+  "share_over_5yd": 0.377
+ },
+ "showcase_candidates": {
+  "missed": 4,
+  "made": 8
+ },
+ "showcase": [
   {
-   "N": 5,
-   "player_seasons": 200,
-   "A": 0.194,
-   "A_ci": [
-    0.054,
-    0.325
-   ],
-   "P": 0.184,
-   "P_ci": [
-    0.042,
-    0.325
-   ],
-   "B": 0.199,
-   "B_ci": [
-    0.06,
-    0.33
-   ],
-   "C": 0.196,
-   "C_ci": [
-    0.057,
-    0.329
-   ],
-   "D": 0.081,
-   "D_ci": [
-    -0.067,
-    0.234
-   ],
-   "E": 0.193,
-   "E_ci": [
-    0.052,
-    0.325
-   ],
-   "A_minus_C_ci": [
-    -0.009,
-    0.005
-   ],
-   "A_minus_D_ci": [
-    -0.008,
-    0.227
-   ],
-   "A_minus_E_ci": [
-    -0.019,
-    0.022
-   ]
+   "game_id": 2026010405,
+   "play_id": 1115,
+   "season": 2025,
+   "week": 18,
+   "defender": "Cameron Mitchell",
+   "role": "CB",
+   "job": "deep",
+   "carrier": "Xavier Hutchinson",
+   "desc": "(14:19) B.Fisher reported in as eligible.  C.Stroud pass short middle to X.Hutchinson ran ob at IND 33 for 33 yards (C.Bynum).",
+   "start_yd": 10.3,
+   "chase_s": 4.3,
+   "ghost_contact_s": 1.8,
+   "real_contact_s": null,
+   "real_closest_yd": 4.4,
+   "end_gap_yd": 4.4,
+   "own_vmax": 10.94,
+   "own_tau": 1.05,
+   "angle_err": 48.0,
+   "speed_share": 0.74,
+   "tackle": false,
+   "yac": 19.0
   },
   {
-   "N": 10,
-   "player_seasons": 196,
-   "A": 0.227,
-   "A_ci": [
-    0.095,
-    0.352
-   ],
-   "P": 0.263,
-   "P_ci": [
-    0.126,
-    0.395
-   ],
-   "B": 0.232,
-   "B_ci": [
-    0.1,
-    0.359
-   ],
-   "C": 0.228,
-   "C_ci": [
-    0.096,
-    0.353
-   ],
-   "D": 0.149,
-   "D_ci": [
-    0.003,
-    0.303
-   ],
-   "E": 0.225,
-   "E_ci": [
-    0.091,
-    0.352
-   ],
-   "A_minus_C_ci": [
-    -0.01,
-    0.008
-   ],
-   "A_minus_D_ci": [
-    -0.038,
-    0.189
-   ],
-   "A_minus_E_ci": [
-    -0.017,
-    0.02
-   ]
-  },
-  {
-   "N": 20,
-   "player_seasons": 189,
-   "A": 0.221,
-   "A_ci": [
-    0.094,
-    0.347
-   ],
-   "P": 0.32,
-   "P_ci": [
-    0.194,
-    0.447
-   ],
-   "B": 0.226,
-   "B_ci": [
-    0.1,
-    0.354
-   ],
-   "C": 0.221,
-   "C_ci": [
-    0.096,
-    0.348
-   ],
-   "D": 0.145,
-   "D_ci": [
-    -0.009,
-    0.288
-   ],
-   "E": 0.22,
-   "E_ci": [
-    0.098,
-    0.344
-   ],
-   "A_minus_C_ci": [
-    -0.012,
-    0.011
-   ],
-   "A_minus_D_ci": [
-    -0.024,
-    0.171
-   ],
-   "A_minus_E_ci": [
-    -0.021,
-    0.021
-   ]
-  },
-  {
-   "N": 40,
-   "player_seasons": 173,
-   "A": 0.366,
-   "A_ci": [
-    0.228,
-    0.496
-   ],
-   "P": 0.358,
-   "P_ci": [
-    0.226,
-    0.491
-   ],
-   "B": 0.374,
-   "B_ci": [
-    0.237,
-    0.502
-   ],
-   "C": 0.366,
-   "C_ci": [
-    0.226,
-    0.493
-   ],
-   "D": 0.294,
-   "D_ci": [
-    0.14,
-    0.435
-   ],
-   "E": 0.36,
-   "E_ci": [
-    0.221,
-    0.488
-   ],
-   "A_minus_C_ci": [
-    -0.015,
-    0.013
-   ],
-   "A_minus_D_ci": [
-    -0.026,
-    0.191
-   ],
-   "A_minus_E_ci": [
-    -0.019,
-    0.032
-   ]
+   "game_id": 2025111611,
+   "play_id": 4273,
+   "season": 2025,
+   "week": 11,
+   "defender": "Chamarri Conner",
+   "role": "S",
+   "job": "zone",
+   "carrier": "Pat Bryant",
+   "desc": "(2:59) (Shotgun) B.Nix pass short left to P.Bryant to DEN 31 for 5 yards (C.Roland-Wallace; C.Conner).",
+   "start_yd": 14.4,
+   "chase_s": 3.5,
+   "ghost_contact_s": 2.5,
+   "real_contact_s": 2.4,
+   "real_closest_yd": 0.5,
+   "end_gap_yd": 1.2,
+   "own_vmax": 10.92,
+   "own_tau": 1.11,
+   "angle_err": 9.0,
+   "speed_share": 0.8,
+   "tackle": true,
+   "yac": 7.0
   }
  ],
- "forward_tackles": {
-  "n": 123,
-  "r2_base": 0.2891,
-  "A": {
-   "dR2": 0.0077,
-   "ci": [
-    0.0,
-    0.0523
-   ],
-   "coef": 0.072,
-   "p": 0.261
-  },
-  "P": {
-   "dR2": 0.0101,
-   "ci": [
-    0.0,
-    0.0609
-   ],
-   "coef": 0.092,
-   "p": 0.198
-  },
-  "C": {
-   "dR2": 0.009,
-   "ci": [
-    0.0001,
-    0.0564
-   ],
-   "coef": 0.078,
-   "p": 0.226
-  },
-  "D": {
-   "dR2": 0.011,
-   "ci": [
-    0.0001,
-    0.0613
-   ],
-   "coef": 0.076,
-   "p": 0.18
-  },
-  "E": {
-   "dR2": 0.0073,
-   "ci": [
-    0.0,
-    0.0523
-   ],
-   "coef": 0.007,
-   "p": 0.276
-  }
- },
- "forward_next_season_snaps": {
-  "n": 106,
-  "r2_base": 0.3586,
-  "A": {
-   "dR2": 0.0014,
-   "ci": [
-    0.0,
-    0.034
-   ],
-   "coef": 1.794,
-   "p": 0.647
-  },
-  "P": {
-   "dR2": 0.0111,
-   "ci": [
-    0.0001,
-    0.0565
-   ],
-   "coef": 5.712,
-   "p": 0.189
-  },
-  "C": {
-   "dR2": 0.0011,
-   "ci": [
-    0.0,
-    0.0319
-   ],
-   "coef": 1.633,
-   "p": 0.677
-  },
-  "D": {
-   "dR2": 0.0002,
-   "ci": [
-    0.0,
-    0.0322
-   ],
-   "coef": -0.6,
-   "p": 0.869
-  },
-  "E": {
-   "dR2": 0.0017,
-   "ci": [
-    0.0,
-    0.0344
-   ],
-   "coef": 0.212,
-   "p": 0.609
-  }
- },
- "concurrent_far_tackle_r": {
-  "DB": 0.098,
-  "DL": 0.26
- },
- "transfer": {
-  "DB": {
-   "slope_raw": 0.446,
-   "r": 0.337,
-   "slope_wadj": 0.434,
-   "ci_wadj": [
-    0.213,
-    0.656
-   ],
-   "r_vmax_weight": -0.069,
-   "n": 104,
-   "players": 60,
-   "vmax_range": [
-    10.46,
-    11.85
-   ]
-  },
-  "DL": {
-   "slope_raw": 0.72,
-   "r": 0.742,
-   "slope_wadj": 0.51,
-   "ci_wadj": [
-    0.241,
-    0.779
-   ],
-   "r_vmax_weight": -0.796,
-   "n": 101,
-   "players": 60,
-   "vmax_range": [
-    8.85,
-    11.44
-   ]
-  }
- },
- "chase_ceiling_share_of_vmax": {
-  "DB": {
-   "count": 104.0,
-   "25%": 0.684,
-   "50%": 0.719,
-   "75%": 0.739
-  },
-  "DL": {
-   "count": 101.0,
-   "25%": 0.608,
-   "50%": 0.651,
-   "75%": 0.681
-  }
- },
- "season_top_share_of_vmax": {
-  "DB": {
-   "count": 104.0,
-   "25%": 0.816,
-   "50%": 0.835,
-   "75%": 0.856,
-   "max": 0.915
-  },
-  "DL": {
-   "count": 101.0,
-   "25%": 0.709,
-   "50%": 0.738,
-   "75%": 0.762,
-   "max": 0.842
-  }
- },
- "n_season_max_above_vmax": 2,
- "n_player_seasons_transfer": 205,
- "corr_pursuit_vmax_within": {
-  "DB": 0.242,
-  "DL": -0.065
- },
- "corr_pursuit_weight_within": {
-  "DB": -0.031,
-  "DL": -0.149
- },
- "spearman_pursuit_pick": {
-  "DB": -0.018,
-  "DL": 0.288
- },
- "spearman_pursuit_chases_per_game": {
-  "DB": -0.021,
-  "DL": -0.565
- },
- "mean_pursuit_by_role": {
-  "CB": {
-   "mean": 33.02,
-   "size": 31
-  },
-  "DB": {
-   "mean": 32.52,
-   "size": 2
-  },
-  "EDGE": {
-   "mean": 33.56,
-   "size": 30
-  },
-  "IDL": {
-   "mean": 33.67,
-   "size": 24
-  },
-  "S": {
-   "mean": 33.09,
-   "size": 23
-  }
- },
- "mean_pursuit_round1_vs_rest": {
-  "false": {
-   "mean": 33.53,
-   "size": 98
-  },
-  "true": {
-   "mean": 31.59,
-   "size": 12
-  }
- },
- "within_player_by_game_snaps_pts": {
-  "DB": {
-   "(0, 25]": 1.02,
-   "(25, 45]": 0.12,
-   "(45, 999]": -0.19
-  },
-  "DL": {
-   "(0, 25]": 0.18,
-   "(25, 45]": -0.02,
-   "(45, 999]": -0.22
-  }
- },
- "within_player_by_game_snaps_n": {
-  "DB": {
-   "(0, 25]": 3240,
-   "(25, 45]": 7503,
-   "(45, 999]": 22425
-  },
-  "DL": {
-   "(0, 25]": 7789,
-   "(25, 45]": 11741,
-   "(45, 999]": 5037
-  }
- },
- "chases_per_game_median": 18.0,
- "se_pts_by_window_games": {
-  "1": 4.26,
-  "2": 3.01,
-  "4": 2.13,
-  "8": 1.5
- },
- "min_detectable_change_4g_vs_4g_pts": 5.9,
- "weekly_players": [
-  "Jordan Battle",
-  "Keeanu Benton"
- ],
- "flag_rule": {
-  "n_far_frontside_chases": 4003,
-  "n_flagged": 401,
-  "resid_threshold": -0.18
- },
- "flag_rate_split_half": {
-  "n": 42,
-  "r": 0.18
- },
- "n_leaderboard_players": 98,
- "n_by_role": {
-  "CB": 30,
-  "EDGE": 25,
-  "S": 23,
-  "IDL": 19,
-  "DB": 1
- },
- "leaderboard": [
+ "film_strip": [
   {
-   "role": "CB",
-   "end": "top",
-   "player": "Darrell Luter",
-   "pos": "CB",
-   "draft": "2023 #155",
-   "chases": 186,
-   "games": 12,
-   "pursuit": "39.8 \u00b1 1.9"
-  },
-  {
-   "role": "CB",
-   "end": "top",
-   "player": "Kelee Ringo",
-   "pos": "CB",
-   "draft": "2023 #105",
-   "chases": 380,
-   "games": 26,
-   "pursuit": "36.9 \u00b1 1.4"
-  },
-  {
-   "role": "CB",
-   "end": "bottom",
-   "player": "Josh Newton",
-   "pos": "CB",
-   "draft": "2024 #149",
-   "chases": 444,
-   "games": 27,
-   "pursuit": "26.7 \u00b1 1.3"
-  },
-  {
-   "role": "CB",
-   "end": "bottom",
-   "player": "Quinyon Mitchell",
-   "pos": "CB",
-   "draft": "2024 #22",
-   "chases": 1091,
-   "games": 32,
-   "pursuit": "26.5 \u00b1 1.0"
-  },
-  {
+   "kind": "missed",
+   "game_id": 2025122801,
+   "play_id": 1106,
+   "season": 2025,
+   "week": 17,
+   "defender": "Jordan Battle",
    "role": "S",
-   "end": "top",
-   "player": "Malaki Starks",
-   "pos": "FS",
-   "draft": "2025 #27",
-   "chases": 602,
-   "games": 17,
-   "pursuit": "37.3 \u00b1 1.3"
+   "carrier": "Michael Wilson",
+   "yac": 25.0,
+   "spare_s": 1.3,
+   "closest_yd": 4.7,
+   "angle": 27,
+   "speed_share": 0.6
   },
   {
+   "kind": "missed",
+   "game_id": 2025112308,
+   "play_id": 750,
+   "season": 2025,
+   "week": 12,
+   "defender": "Darien Porter",
+   "role": "CB",
+   "carrier": "Harold Fannin",
+   "yac": 19.0,
+   "spare_s": 1.0,
+   "closest_yd": 5.2,
+   "angle": 66,
+   "speed_share": 0.71
+  },
+  {
+   "kind": "missed",
+   "game_id": 2025113007,
+   "play_id": 2931,
+   "season": 2025,
+   "week": 13,
+   "defender": "Jay Ward",
    "role": "S",
-   "end": "top",
-   "player": "Cole Bishop",
-   "pos": "SS",
-   "draft": "2024 #60",
-   "chases": 757,
-   "games": 27,
-   "pursuit": "36.7 \u00b1 1.1"
+   "carrier": "Jaxon Smith-Njigba",
+   "yac": 19.0,
+   "spare_s": 0.9,
+   "closest_yd": 4.4,
+   "angle": 25,
+   "speed_share": 0.76
   },
   {
+   "kind": "taken",
+   "game_id": 2025111611,
+   "play_id": 4273,
+   "season": 2025,
+   "week": 11,
+   "defender": "Chamarri Conner",
    "role": "S",
-   "end": "bottom",
-   "player": "Kaevon Merriweather",
-   "pos": "SS",
-   "draft": "2023 UDFA",
-   "chases": 250,
-   "games": 23,
-   "pursuit": "30.5 \u00b1 1.7"
-  },
-  {
-   "role": "S",
-   "end": "bottom",
-   "player": "Jordan Battle",
-   "pos": "SS",
-   "draft": "2023 #95",
-   "chases": 1298,
-   "games": 47,
-   "pursuit": "30.3 \u00b1 0.9"
-  },
-  {
-   "role": "EDGE",
-   "end": "top",
-   "player": "Marshawn Kneeland",
-   "pos": "DE",
-   "draft": "2024 #56",
-   "chases": 238,
-   "games": 18,
-   "pursuit": "37.7 \u00b1 1.7"
-  },
-  {
-   "role": "EDGE",
-   "end": "top",
-   "player": "Robert Beal",
-   "pos": "DE",
-   "draft": "2023 #173",
-   "chases": 193,
-   "games": 24,
-   "pursuit": "37.6 \u00b1 1.8"
-  },
-  {
-   "role": "EDGE",
-   "end": "bottom",
-   "player": "Jalen Redmond",
-   "pos": "DE",
-   "draft": "2023 UDFA",
-   "chases": 652,
-   "games": 30,
-   "pursuit": "28.2 \u00b1 1.1"
-  },
-  {
-   "role": "EDGE",
-   "end": "bottom",
-   "player": "Jared Verse",
-   "pos": "OLB",
-   "draft": "2024 #19",
-   "chases": 982,
-   "games": 34,
-   "pursuit": "26.2 \u00b1 1.0"
-  },
-  {
-   "role": "IDL",
-   "end": "top",
-   "player": "Leonard Taylor",
-   "pos": "DT",
-   "draft": "2024 UDFA",
-   "chases": 228,
-   "games": 19,
-   "pursuit": "37.1 \u00b1 1.7"
-  },
-  {
-   "role": "IDL",
-   "end": "top",
-   "player": "Keondre Coburn",
-   "pos": "NT",
-   "draft": "2023 #194",
-   "chases": 168,
-   "games": 19,
-   "pursuit": "35.6 \u00b1 2.0"
-  },
-  {
-   "role": "IDL",
-   "end": "bottom",
-   "player": "Keeanu Benton",
-   "pos": "DT",
-   "draft": "2023 #49",
-   "chases": 1124,
-   "games": 51,
-   "pursuit": "29.9 \u00b1 0.9"
-  },
-  {
-   "role": "IDL",
-   "end": "bottom",
-   "player": "Byron Murphy",
-   "pos": "DT",
-   "draft": "2024 #16",
-   "chases": 746,
-   "games": 31,
-   "pursuit": "29.8 \u00b1 1.1"
+   "carrier": "Pat Bryant",
+   "yac": 7.0,
+   "spare_s": 1.0,
+   "closest_yd": 0.5,
+   "angle": 9,
+   "speed_share": 0.8
   }
  ],
- "ghost_examples": [
-  {
-   "label": "high-residual chase",
-   "player": "Isaiah McGuire",
-   "game_id": 2025101206,
-   "play_id": 2605,
-   "m": 0.583,
-   "peak": 5.89,
-   "closing": 5.89,
-   "reach": 10.1,
-   "v0_toward": 0.0,
-   "T": 4.5,
-   "d_end": 14.7,
-   "ghost_arrives_s": 2.4,
-   "player_final_dist": 2.7,
-   "yards": 10,
-   "job": "run",
-   "desc": "(11:47) S.Anderson reported in as eligible.  J.Smith right end to PIT 42 for 10 yards (T.Campbell)."
+ "fig2_realtime_by_distance": {
+  "0-6": {
+   "not_rate": 0.262,
+   "not_n": 42,
+   "chance_rate": 0.257,
+   "chance_n": 339
   },
-  {
-   "label": "flagged chase",
-   "player": "Isaiah McGuire",
-   "game_id": 2024111704,
-   "play_id": 1189,
-   "m": 0.021,
-   "peak": 4.97,
-   "closing": 0.2,
-   "reach": 9.6,
-   "v0_toward": 0.0,
-   "T": 3.0,
-   "d_end": 10.0,
-   "ghost_arrives_s": 1.9,
-   "player_final_dist": 11.8,
-   "yards": 7,
-   "job": "run",
-   "desc": "(14:14) A.Kamara right tackle to NO 27 for 7 yards (D.Bush)."
+  "6-10": {
+   "not_rate": 0.076,
+   "not_n": 66,
+   "chance_rate": 0.11,
+   "chance_n": 319
+  },
+  "10-15": {
+   "not_rate": 0.016,
+   "not_n": 186,
+   "chance_rate": 0.029,
+   "chance_n": 382
+  },
+  "15-20": {
+   "not_rate": 0.02,
+   "not_n": 294,
+   "chance_rate": 0.029,
+   "chance_n": 279
+  },
+  "20+": {
+   "not_rate": 0.005,
+   "not_n": 818,
+   "chance_rate": 0.015,
+   "chance_n": 263
   }
- ]
+ },
+ "spare_pooled": {
+  "under_0p5": 0.039,
+  "n_under": 3047,
+  "at_least_0p5": 0.502,
+  "n_at_least": 600
+ },
+ "fig2_spare_bins": {
+  "labels": [
+   "short by > 1 s",
+   "short by 0-1 s",
+   "0-0.5 s to spare",
+   "0.5-1 s",
+   "1-2 s",
+   "> 2 s"
+  ],
+  "rate": [
+   0.0,
+   0.099,
+   0.11,
+   0.438,
+   0.566,
+   0.451
+  ],
+  "n": [
+   1850,
+   1042,
+   155,
+   192,
+   286,
+   122
+  ]
+ },
+ "fig2_by_distance": {
+  "0-6": {
+   "unreachable_rate": 0.269,
+   "unreachable_n": 108,
+   "reachable_rate": 0.663,
+   "reachable_n": 332
+  },
+  "6-10": {
+   "unreachable_rate": 0.093,
+   "unreachable_n": 269,
+   "reachable_rate": 0.305,
+   "reachable_n": 154
+  },
+  "10-15": {
+   "unreachable_rate": 0.043,
+   "unreachable_n": 622,
+   "reachable_rate": 0.218,
+   "reachable_n": 142
+  },
+  "15-20": {
+   "unreachable_rate": 0.017,
+   "unreachable_n": 648,
+   "reachable_rate": 0.149,
+   "reachable_n": 67
+  },
+  "20+": {
+   "unreachable_rate": 0.009,
+   "unreachable_n": 1245,
+   "reachable_rate": 0.167,
+   "reachable_n": 60
+  }
+ },
+ "runtime_s": 167
 }

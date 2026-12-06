@@ -1,110 +1,95 @@
-# Pursuit%: Motor Measured Against Each Player's Own Combine Sprint
+# Could He Get There? Grading Pursuit With a Combine Ghost
 
-**Summary.** Each player's tracked Combine 40 gives him a sprint profile: a top speed and an acceleration time. We use it to score 57,735 regular-season chases by 155 young DBs and DLs. Three findings:
+![Figure 1](figures/fig1_ghost.gif)
+*Figure 1. A real 2025 play. Xavier Hutchinson catches the ball 10.3 yd from cornerback Cameron Mitchell (deep coverage). The white circle is Mitchell's ghost: his Combine 40 curve at game speed, released from his spot and speed at the catch, taking an angle. It arrives at 1.8 s. Mitchell runs 48° off a lead line, never gets closer than 4.4 yd, and Hutchinson gains 19 yards after the catch.*
 
-1. **Combine top speed is a ceiling, and it carries into games.** No chase peak exceeds it. A season's 99th-percentile play reaches a median 84% (DB) and 74% (DL) of it, and a faster 40 means a faster game top speed in both groups.
-2. **Pursuit%** is a player's peak closing speed on a chase as a share of the speed his Combine profile could reach, after adjusting for the situation. Role means are equal, and its split-half reliability is 0.77.
-3. **Honest limits.** Raw closing speed and a stopwatch 40 do as well. It forecasts neither tackles nor snaps, is a season number, and was not checked on film.
+**Summary.** When a rookie receiver catches the ball with a rookie defender on the field, both are tracked. We send a ghost after the carrier's real path, built from nothing but the defender's Combine 40. If the ghost gets there before the play ends, the chase was a **chance**.
 
-## Why this metric
+1. **In real time, on a held-out season, it foresees who will get close.** With every rule frozen and the models fitted on 2023–24 chases, then scored on 2025: one second after the catch, using only the carrier's path so far, the ghost cuts tackle-prediction error (log-loss) by **4.3% (95% CI 1.7 to 7.0)** against distance, time and the carrier's state at that moment. Its live value is foreseeing, from the catch, whether he will be close: once a model knows where he is at that moment, it adds (all seasons) −0.3% (−1.1 to 0.3).
+2. **Graded after the play, chances are where tackles are.** For coverage players, 29.5% of chases are chances, and they hold 76.6% of tackles and assists (46.7% tackle rate, against 6.0%).
+3. **The Combine sets the ghost's speed.** Game top speed is 83% of Combine top speed for defensive backs and 74% for linemen. A ghost at that share of his Combine speed is within −0.5 to 0.9% of one built from his earlier NFL games at every career stage (none significant), so it works from week 1.
+4. **It measures opportunity, not ability.** On a missed chance it shows why: a worse angle (26° off a lead line, against 15°) and less speed (51% of his Combine curve, against 68%). Neither predicts the next miss: a film queue, not a player grade.
 
-Coaches grade pursuit: when the ball went away, did he run to it? Sports scientists measure effort against each player's *own* tested top speed. A 7 yd/s (14 mph) chase is a sprint for a nose tackle and a jog for a corner.
+## Why chances
 
-## 1. The Combine sprint profile
+Coaches grade pursuit on film, but a grade needs a denominator: a safety 25 yards away on a 2-second catch-and-tackle had no chance; a corner 8 yards away on a 4-second run after catch did. Can the Combine 40 say which chases were chances?
 
-We fit the mono-exponential sprint model, `v(t) = vmax·(1 − e^(−(t − t0)/tau))`, to 793 tracked 40s by 418 players (Figure 1), with `vmax` fixed rather than jointly fitted:
+## 1. The sprint profile
 
-- **`vmax`** is the attempt's peak smoothed speed. It repeats at r = 0.92 (DB) and 0.98 (DL); we keep each player's best.
-- **`tau`** and `t0` are least-squares fits, averaged over attempts. `tau` repeats at r = 0.56 (DB) and 0.63 (DL) but barely tracks the official 10-yard split (r = 0.12, 0.02). It is shrunk toward the group median (1.14 s) in proportion to its repeatability.
+We fit the standard sprint model, `v(t) = vmax·(1 − e^(−(t − t0)/tau))`, to 793 tracked 40s by 418 players. `vmax` is the peak smoothed speed (attempt-to-attempt r = 0.92 for DBs, 0.98 for DLs). `tau`, the acceleration time, repeats at r = 0.56 and 0.63 and is shrunk toward the position median (1.14 s). A stopwatch profile from the 10-yard split is much quicker (`tau` 0.62 s for DBs). Aimed straight at the carrier, the sensor curve predicts tackles better (2.2%, 0.5 to 4.0); with the lead aim below, the two tie.
 
-Together they give a **reachable speed**: starting at `v0` toward the play, with `T` seconds, `reach = vmax − (vmax − v0)·e^(−T/tau)`. A player moving away from the play starts at `v0 = 0` with no braking cost, so his reach is generous.
+## 2. True chases
 
-![Figure 1](figures/fig1_profile.png)
-*Figure 1. Left: one median-speed DB's tracked 40 (dots) and the fitted profile. Right: reachable speed by chase length for the median DB and DL profiles.*
+A **true chase** is a regular-season play where a cohort receiver or tight end caught the ball and a cohort defender of the other team was tracked. It runs from the catch to the first tackle, out-of-bounds, touchdown or fumble, and lasts at least 1 s. That leaves **4,563 chases by 179 defenders in 566 games**. His job (rush, man, deep zone or other zone) comes from the league's fields.
 
-## 2. Chases, and what the situation demands
+## 3. The ghost
 
-A **chase** runs from the moment a ball carrier has the ball (handoff, catch or scramble) to the end of the play, for every tracked DB or DL of the 2023–25 draft classes, if it lasts 1 s or more. That gives 57,735 regular-season chases by 78 DBs and 77 DLs. No-plays, two-point tries, kneels, and plays with an accepted penalty, fumble or lateral (1,589 chases) are dropped.
+The ghost starts at the defender's real position and velocity at the catch. Every 0.1 s it accelerates toward an aim point, `a = (vmax·u − v)/tau`, with `u` pointing at the aim; in a straight line this is exactly the sprint curve. It aims where the carrier will be if he keeps his current velocity (looking ahead at most 1.5 s). Contact means within 1.0 yd. **Chance** uses his Combine top speed × his position's game-to-Combine ratio (0.83 for DBs, 0.74 for DLs) and his position's `tau`, so it needs nothing from his NFL games. The pre-registered ghost ran at full Combine speed straight at him; Table 1 has every version.
 
-**The game data has no ball, carrier or blockers**, so we rebuild an approximate **end spot** from the line of scrimmage, the yards gained and the play-text direction ("left end", "short right"). For each chase:
-- **Closing speed** is the player's tracked speed times the cosine between his direction of travel and the line to the end spot, frame by frame. Running away counts as negative and sideways as zero, and it never exceeds his speed. Its peak over the chase is the numerator.
-- **m = peak closing speed / reach**, with `v0` his speed toward the end spot at the start.
+## 4. Does it predict tackles?
 
-A situation model (OLS, in-sample R² = 0.41) removes what is not the player:
-- alignment × play type;
-- **his job**: on pass plays, pass rush (get-off or blitz, checked first), man, deep zone or underneath zone; on runs, "run" (DLs: 9,244 pass-rush, 14,856 run chases);
-- team man or zone;
-- **front side, back side or middle** of the play;
-- his heading at the start;
-- `d_end` × chase time, plus required speed as a share of his own `vmax`;
-- yards, snap depth, down, quarter, season, garbage time;
-- **a linear `vmax` term within each position group**.
+The outcome is a tackle or assist credited to him, not built by us. The test set is the 3,647 chases whose defender has a tracked 40 and official split (148 defenders, 421 tackles or assists). Logistic regressions are scored by 5-fold cross-validation grouped by defender, with intervals from 2,000 bootstrap resamples of defenders. The baseline uses distance at the catch, chase time, their product and his speed toward the carrier. Ghost models add whether the ghost got there, its time to spare and its closest approach.
 
-Some controls (yards, chase time, `d_end`) depend on how the play ended, which the defender can influence, so some real pursuit may be adjusted away. We split the residuals into player, game-within-player and chase variance components (7.74 / 3.78 / 258 pts²). **Pursuit%** is the empirical-Bayes player estimate on the scale of m (league mean 32.7%). Its standard error allows for chases within a game being correlated.
+![Figure 2](figures/fig2_reach.png)
+*Figure 2. Tackle or assist rate, chances against non-chances, within the same distance. Left: in real time, 1.0 s after the catch (2,988 chases). Right: graded after the play.*
 
-## 3. Does the Combine anchor earn its place?
+In real time, chances hold 83.3% of tackles (9.2% against 2.1%), but at the same distance 1.0 s after the catch they convert alike: the live split is mostly closeness.
 
-We built six versions, all through the same situation model. Reliability compares alternating games in each player's own order (116 players). Cold start: a player's first 20 chases of a season predict version D on his remaining chases. D is the target because no other version is built from it. Forward tests: weeks 1–9 predict tackles per snap in weeks 10–18, and season *s* predicts snaps in *s+1*, beyond the earlier value, weight, `vmax` and draft slot.
-
-![Figure 2](figures/fig2_validation.png)
-*Figure 2. Left: split-half reliability of six versions (95% player-bootstrap CI). Middle: each player-season's top game speed (99th percentile of per-play peaks, all defensive snaps) against Combine `vmax`; the dashed line is equality. Right: Pursuit% against `vmax` within group.*
-
-| Version | Split-half r [95% CI] | Cold start, 20 chases | Tackles/snap ΔR² | Next-season snaps ΔR² |
-|---|---|---|---|---|
-| **A. Pursuit%**: closing speed / own reach | 0.77 [0.68, 0.85] | 0.22 | 0.008 (p 0.26) | 0.001 (p 0.65) |
-| P. peak speed in any direction / own reach | 0.82 [0.76, 0.88] | 0.32 | 0.010 (p 0.20) | 0.011 (p 0.19) |
-| B. closing / group-median profile | 0.78 [0.69, 0.86] | 0.23 | n/a | n/a |
-| C. closing / profile from stopwatch 40 | 0.78 [0.68, 0.85] | 0.22 | 0.009 (p 0.23) | 0.001 (p 0.68) |
-| D. closing / in-game ceiling | 0.58 [0.45, 0.70] | 0.15 | 0.011 (p 0.18) | 0.000 (p 0.87) |
-| E. raw closing speed, no denominator | 0.79 [0.70, 0.85] | 0.22 | 0.007 (p 0.28) | 0.002 (p 0.61) |
-
-*Table 1. Six versions on four tests. CIs from player-cluster bootstraps; forward-test p-values from OLS.*
-
-- **The Combine denominator adds nothing measurable.** Raw closing speed (E) ties Pursuit% on every test (A − E reliability: −0.033 to 0.009). A group-median profile (B) is slightly *more* reliable than each player's own (A − B: −0.021 to −0.001), and a stopwatch 40 (C) matches the tracked one. The only version it beats is an in-game ceiling (D), by 0.12 to 0.27. What the Combine adds is interpretation: m reads as a share of what this player could reach.
-- **Peak speed in any direction (P) is at least as repeatable (A − P: −0.14 to 0.02) but is not pursuit:** it correlates 0.44 with peak closing speed and credits momentum from a rush or drop.
-- **It is not a production forecast.** No version adds significantly to forward tackles or next-season snaps. Over the same games, a player's tackle rate on far chases correlates with Pursuit% at r = 0.10 (DB) and 0.26 (DL).
-
-**What the Combine tells scouts.** No chase peak exceeded the player's Combine top speed (highest 96%), though 2 of 205 player-seasons had one play faster than it. A player's fastest chases reach a median 72% (DB) and 65% (DL) of it, and his 99th-percentile play 84% and 74%. A faster 40 shows up on Sundays in both groups: +0.43 yd/s per yd/s for DBs [0.21, 0.66] and +0.51 for DLs [0.24, 0.78], adjusted for weight, with CIs clustered by player. (DL `vmax` and weight correlate at −0.80; the raw DL slope is 0.72.)
-
-## 4. What it shows
-
-Among the 110 players with 100+ chases, role means are equal: 33.0 (CB), 33.1 (S), 33.6 (EDGE), 33.7 (IDL). It is not fully neutral, though. It rises with `vmax` for DBs (r = 0.24; DL −0.07), later DL picks score higher (Spearman 0.29), and first-round picks average 31.6 against 33.5 for everyone else (12 and 98 players). So we rank within role:
-
-| Role | Highest Pursuit% (±90%) | Lowest Pursuit% (±90%) |
+| Model (3,647 chases, held-out defenders) | Log-loss | AUC |
 |---|---|---|
-| CB | Darrell Luter 39.8 ±1.9; Kelee Ringo 36.9 ±1.4 | Josh Newton 26.7 ±1.3; Quinyon Mitchell 26.5 ±1.0 |
-| S | Malaki Starks 37.3 ±1.3; Cole Bishop 36.7 ±1.1 | Kaevon Merriweather 30.5 ±1.7; Jordan Battle 30.3 ±0.9 |
-| EDGE | Marshawn Kneeland 37.7 ±1.7; Robert Beal 37.6 ±1.8 | Jalen Redmond 28.2 ±1.1; Jared Verse 26.2 ±1.0 |
-| IDL | Leonard Taylor 37.1 ±1.7; Keondre Coburn 35.6 ±2.0 | Keeanu Benton 29.9 ±0.9; Byron Murphy 29.8 ±1.1 |
+| Distance, time, closing speed | 0.2185 | 0.914 |
+| At the catch only (7 features), no ghost | 0.2085 | 0.916 |
+| Pre-registered ghost (position profile, full speed) | 0.2009 | 0.926 |
+| Lead ghost, his full Combine speed | 0.1911 | 0.934 |
+| **Lead ghost, his Combine × position factor (chance)** | **0.1828** | **0.943** |
+| Lead ghost, his Combine × one pooled 0.79 | 0.1851 | 0.940 |
+| Lead ghost, his game top speed from earlier games | 0.1829 | 0.942 |
+| Lead ghost, his game top speed, full season (uses later games) | 0.1824 | 0.943 |
 
-*Table 2. Extremes among the 98 players with 150+ chases. Full list: `pursuit_pct_all_players.csv`.*
+*Table 1. Tackle prediction. Lower log-loss is better.*
 
-- **Usage remains for DLs.** DLs who chase more per game score lower (Spearman −0.57; DB −0.02). Game-level snap load explains little: *within* a player, heavy-snap games (45+) score only 0.4 points below light ones (≤25) for DLs and 1.2 for DBs. Fatigue within a game was not tested. The usage gap may be role duties our fields do not see, or real; we cannot tell which.
+![Figure 3](figures/fig3_ladder.png)
+*Figure 3. Left: Combine against game top speed. Right: percent cut in log-loss, 95% intervals; right of zero favours the first named. “Tested on 2025” rows were fitted on 2023–24; the rest use held-out defenders. Blue: significant.*
 
-## 5. The Combine ghost and the film queue
+- **Real time.** Because a chase ends at the first tackle, the full carrier path partly tells the ghost the answer. So we stop the clock 1.0 s after the catch (chases still running then, where he was not yet within 1.5 yd) and the ghost assumes the carrier keeps his velocity: 3.2% (0.7 to 5.8) on all seasons, 4.3% (1.7 to 7.0) on 2025 with frozen rules (1,828 chases). Restarted from his real spot, against a baseline that knows it: −0.3% (−1.1 to 0.3); at the catch, 0.8% (−0.2 to 2.0).
+- **Held-out 2025.** The lead aim, the speed factor and the horizon were chosen after the pre-registered run, with all seasons in view, so we froze them, re-estimated the factors from 2023–24 games (0.83 and 0.74), fitted on 2023–24 chases and scored 2,226 chases from 2025: 16.4% (11.6 to 20.8) over the whole play, 13.8% (5.7 to 20.8) for the 41 rookies of 2025.
+- **All seasons.** The chance ghost beats distance and time by 16.3% (12.3 to 20.5), 12.3% (7.7 to 17.2) among coverage players; the pre-registered ghost by 8.0% (4.7 to 11.4).
+- **Physics.** Capping acceleration and braking at his Combine 3-cone and shuttle binds on 2.2% of chases and changes nothing (−0.6%, −1.3 to 0.1); a 0.5 or 1.5 yd contact radius gives 14.4% or 17.9%. A 0.3 s reaction time before the ghost steers predicts better still (3.3%, 1.1 to 5.4); the frozen definition keeps none.
 
-![Figure 3](figures/fig3_combine_ghost.png)
-*Figure 3. Isaiah McGuire (DE), two far chases on runs to his side, frozen at 60% of the ghost's arrival time. Square: start. Solid: path so far; faint: the rest. Hollow circle: his Combine ghost, which runs straight at the rebuilt end spot (×) at the speed his own profile allows from his starting speed. The notebook output has the animation.*
+## 5. Which Combine?
 
-On the left, the run ended 14.7 yards away. He closed at 5.9 of a reachable 10.1 yd/s (m = 0.58) and finished 2.7 yards from the spot. On the right, a 7-yard run ended 10 yards away. His ghost arrives in 1.9 s. Over 3.0 s his closing speed peaked at 0.2 yd/s; he finished 11.8 yards away (m = 0.02). He moved at up to 5 yd/s, but not toward that spot; only film can say whether the play or the rebuild is wrong.
+![Figure 4](figures/fig5_prior.png)
+*Figure 4. His Combine ghost against a ghost at his game top speed from earlier games only, by his number of earlier plays (under 20: his position's game speed).*
 
-**Flagged chases.** A flagged chase is a far front-side chase (10–30 yd, ≥2.5 s, play to his side, not a pass rush) in the bottom 10% of situation-adjusted residuals: 401 of 4,003. They are exported with game and play IDs (`flagged_chases.csv`). A player's flag rate repeats only at split-half r = 0.18 (42 players). A flag is an unverified candidate for film, not a verdict.
+- **Scale it.** Nobody plays at Combine speed (Figure 3): game top speed (99th percentile of his per-play peaks) is 83% of Combine top speed for DBs and 74% for DLs. It carries over strongly for DLs (r = 0.66), weakly for DBs (r = 0.21). At his position's factor the ghost beats full Combine speed by 4.3% (2.2 to 6.5); one pooled factor (0.79) is 1.2% worse (0.0 to 2.4).
+- **Against game data.** Against his earlier-game speed the Combine ghost is −0.3% (−2.6 to 1.9) under 200 earlier plays, 0.9% (−0.8 to 2.5) at 200–600 and −0.5% (−1.9 to 1.1) after 600 (negative: game data better). Even full-season game speed, which uses later games, is only 0.2% better (−0.8 to 1.3). None is significant, which bounds the gap rather than proving a tie.
+- **The man or the position?** His own Combine ties his position's (0.5%, −0.4 to 1.4), and a braking limit from his own agility drills is no better than his position's (0.1%). The Combine fixes the speed scale; individual differences add little here.
 
-## 6. Season, not week
+## 6. Where it works, and why chances are missed
 
-![Figure 4](figures/fig4_weekly.png)
-*Figure 4. Pursuit% over each player's last four games within a season, with 90% bands, for a DB and a DL with among the most games in the data.*
+![Figure 5](figures/fig4_job.png)
+*Figure 5. Left: by job, the share of chases that are chances and, on chances, how often he got within 1.5 yd and made a tackle or assist. Middle and right: clear coverage chances, missed against taken (dashed: medians).*
 
-A player has a median of 18 chases per game. One game gives a standard error of 4.26 points, against a player SD of 2.78. Four games give 2.13 and eight give 1.50. A change between two 4-game windows must exceed **5.90 points** to be real, which is more than two player SDs, and most swings in Figure 4 stay inside it. Pursuit% is a season trait for scouting and roster review.
+**Coverage players, not rushers.** In coverage, defenders got within 1.5 yd on 71–79% of chances. Pass rushers did so on 39%; the ghost does not see the lineman holding them. "Got there" ignores who made the tackle.
+
+**Angle and legs.** **Angle error** is the median angle between his run and a lead line on the carrier until he got there, and **speed share** is his peak speed over what his full Combine curve could reach in that time. Of 538 clear coverage chances (0.5 s or more to spare), 96 were missed; both measures exist for 95 of the 96 missed and 334 of the 442 taken. Missed ones had worse angles (43.2% over 30°, against 17.7%) and less speed (median 0.51 against 0.68). Against the nearer of the lead line and the line straight at him, which forgives leverage paths, the gap holds (20° against 13°).
+
+**Styles, not grades.** Adjusted for role, job, distance, time and closing speed, with each player's games split alternately, angle error repeats at r = 0.38 (0.09 to 0.55) and speed share at r = 0.47 (0.23 to 0.65) across 65 players. But neither predicts how often he converts chances in his other games (r = 0.04 and 0.13), "got there more often than expected" does not repeat (r = 0.10), and no Combine drill tracks them (1 nominal hit in 14 tests). They describe how a play was missed, not who will miss the next one.
+
+## 7. How a staff would use it
+
+**Monday film queue.** Coverage chances with 0.5 s or more to spare where he never got within 1.5 yd: 96 plays by 46 defenders, 18% of clear chances, about one per team every 8 games. They cost a median 6 yards after catch (4 when he got there). It is a place to look, not a verdict; we did not check it against film.
+
+![Figure 6](figures/fig6_strip.png)
+*Figure 6. Three film-queue plays by corners and safeties with the longest gains (ties broken by more ghost time to spare; Figure 1's play left out), and one chance taken. All 96 are in film_queue.csv.*
+
 
 ## Limitations
 
-- **No opponents or ball.** A DL locked on a blocker or a corner carrying a receiver is invisible.
-- **Approximate end spot.** It is rebuilt from text and yards, with five lateral lanes and no hash. It sets the closing direction, `d_end` and the flags. Its error was not measured.
-- **Role.** Assignment fields cover pass plays only. On runs, role comes from alignment.
-- **Validity.** No film or coach grade was checked against Pursuit% or the flags.
-- **Coverage.** Players without a tracked 40 are excluded; version C's stopwatch mapping was fit on these same players.
+- **Rookie against rookie.** Both players must be in the 2023–25 classes: enough for play-level tests, not weekly grades.
+- **Added after the pre-registered test** ([pre-registration](https://github.com/ToukoUrsin/bdb27-pursuit-pct/blob/792d75f/upgrade/prereg.md), committed before the first run and quoted verbatim at the top of the notebook): the lead aim, the speed factor, the horizon test and the angle and speed measures, chosen with all seasons in view. The frozen 2025 test refits on 2023–24 but is not blind.
+- **No blockers or sideline**, and the 1.5 yd "got there" radius is our choice.
 
 ## Appendix
 
-Every number, table and figure comes from one public notebook that reads only the competition files, runs on CPU in about 5 minutes and writes `numbers.json`: [Pursuit% notebook](https://www.kaggle.com/code/toukoursin/pursuit-rookie-motor-vs-combine-sprint). Bootstraps: 1,000 for reliability and cold start, 500 for forward tests.
+Every number, table and figure comes from one public notebook that reads only the competition files and writes `numbers.json`: [Could He Get There? notebook](https://www.kaggle.com/code/toukoursin/could-he-get-there-a-combine-ghost-on-real-chases). Code: [github.com/ToukoUrsin/bdb27-pursuit-pct](https://github.com/ToukoUrsin/bdb27-pursuit-pct).
